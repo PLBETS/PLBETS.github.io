@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://resources.premierleague.com https://media.api-sports.io https://harry.goatcounter.com; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PLBETS | Champions League</title>
     <link rel="stylesheet" href="style.css">
@@ -22,7 +24,7 @@
     </nav>
     
     <div class="duel-bar">
-        <a href="https://duel.com/r/HarryBarri" target="_blank">Best odds at Duel.com</a> — Higher payouts than traditional bookies
+        <a href="https://duel.com/r/HarryBarri" target="_blank" rel="noopener noreferrer">Best odds at Duel.com</a> — Higher payouts than traditional bookies
     </div>
     
     <div class="container">
@@ -34,14 +36,16 @@
     
     <footer>
         <div class="footer-social">
-            <a href="https://www.tiktok.com/@plbetsnow" target="_blank">TikTok</a>
-            <a href="https://www.instagram.com/plbetsnow/?hl=en" target="_blank">Instagram</a>
-            <a href="https://www.youtube.com/@PLBETSNOW" target="_blank">YouTube</a>
+            <a href="https://www.tiktok.com/@plbetsnow" target="_blank" rel="noopener noreferrer">TikTok</a>
+            <a href="https://www.instagram.com/plbetsnow/?hl=en" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.youtube.com/@PLBETSNOW" target="_blank" rel="noopener noreferrer">YouTube</a>
         </div>
         <p>18+ | Gamble responsibly | Not financial advice</p>
-        <p>Track all bets at <a href="https://duel.com/r/HarryBarri" target="_blank">Duel.com</a></p>
+        <p>Track all bets at <a href="https://duel.com/r/HarryBarri" target="_blank" rel="noopener noreferrer">Duel.com</a></p>
     </footer>
     
+    <script src="bets-data.js" defer></script>
     <script src="script.js" defer></script>
+    <script src="admin-launcher.js" defer></script>
 </body>
 </html>

@@ -1,6 +1,7 @@
-self.options = {
-    "domain": "5gvci.com",
-    "zoneId": 10883927
-}
-self.lary = ""
-importScripts('https://5gvci.com/act/files/service-worker.min.js?r=sw')
+// Retired: PLBETS does not use a service worker or cache betting data.
+self.addEventListener('install', () => self.skipWaiting());
+self.addEventListener('activate', event => event.waitUntil((async () => {
+    await self.registration.unregister();
+    const windows = await self.clients.matchAll({type:'window'});
+    for (const client of windows) client.postMessage({type:'plbets-worker-retired'});
+})()));

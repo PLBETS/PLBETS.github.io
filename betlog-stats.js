@@ -1,4 +1,4 @@
-const BETLOG_URL = 'csv/betlog.csv';
+const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 let allBets = [];
 let currentSort = 'newest';
@@ -100,55 +100,21 @@ function getLogo(teamName) {
 
 function getMatchHTML(match) {
     const teams = match.split(' vs ');
-    if (teams.length !== 2) return `<div class="match">${match}</div>`;
+    if (teams.length !== 2) return `<div class="match">${escapeHTML(match)}</div>`;
     const home = teams[0].trim();
     const away = teams[1].trim();
     const homeLogo = getLogo(home);
     const awayLogo = getLogo(away);
-    const homeImg = homeLogo ? `<img src="${homeLogo}" class="team-logo" alt="" onerror="this.style.display='none'">` : '';
-    const awayImg = awayLogo ? `<img src="${awayLogo}" class="team-logo" alt="" onerror="this.style.display='none'">` : '';
-    return `<div class="match"><span class="team-side">${homeImg} ${home}</span><span class="vs">vs</span><span class="team-side">${away} ${awayImg}</span></div>`;
+    const homeImg = homeLogo ? `<img src="${homeLogo}" class="team-logo" alt="">` : '';
+    const awayImg = awayLogo ? `<img src="${awayLogo}" class="team-logo" alt="">` : '';
+    return `<div class="match"><span class="team-side">${homeImg} ${escapeHTML(home)}</span><span class="vs">vs</span><span class="team-side">${escapeHTML(away)} ${awayImg}</span></div>`;
 }
 
-function parseCSV(text) {
-    const normalizedText = text.replace(/\r\n/g, '\n').replace(/\r/g, '\n');
-    const lines = normalizedText.trim().split('\n').filter(line => line.trim() !== '');
-    if (lines.length === 0) return [];
-
-    const headers = lines[0].split(',').map(h => h.trim().toLowerCase());
-    const result = [];
-
-    for (let i = 1; i < lines.length; i++) {
-        const line = lines[i];
-        const obj = {};
-        let current = '';
-        let inQuotes = false;
-        let colIndex = 0;
-
-        for (let j = 0; j < line.length; j++) {
-            const char = line[j];
-            if (char === '"') {
-                inQuotes = !inQuotes;
-            } else if (char === ',' && !inQuotes) {
-                obj[headers[colIndex]] = current.trim();
-                current = '';
-                colIndex++;
-            } else {
-                current += char;
-            }
-        }
-
-        obj[headers[colIndex]] = current.trim();
-        result.push(obj);
-    }
-
-    return result.filter(row => row.date && row.date.trim() !== '');
-}
 
 function createHistoryCard(bet) {
     const resultClass = bet.results.toLowerCase();
     const oddsDisplay = bet.market ? bet.market + ' @ ' + bet.odds : bet.odds;
-    return `<div class="bet-card ${resultClass}"><div class="date">${bet.date}</div>${getMatchHTML(bet.match)}${bet.analysis ? `<div class="analysis">${bet.analysis}</div>` : ''}<div class="odds-line"><span class="odds">${oddsDisplay}</span><span class="result ${resultClass}">${bet.results.toUpperCase()} ${bet.units}</span></div></div>`;
+    return `<div class="bet-card ${resultClass}"><div class="date">${escapeHTML(bet.date)}</div>${getMatchHTML(bet.match)}${bet.analysis ? `<div class="analysis">${escapeHTML(bet.analysis)}</div>` : ''}<div class="odds-line"><span class="odds">${escapeHTML(oddsDisplay)}</span><span class="result ${resultClass}">${escapeHTML(bet.results.toUpperCase())} ${escapeHTML(bet.units)}</span></div></div>`;
 }
 
 function filterBets(bets, searchTerm) {
@@ -163,14 +129,14 @@ function sortBets(bets, sortType) {
     if (sortType.startsWith('league-')) {
         const league = sortType.split('-')[1].toUpperCase();
         filtered = filtered.filter(b => b.league && b.league.toUpperCase() === league);
-        return filtered.sort((a, b) => new Date(b.date) - new Date(a.date));
+        return filtered.sort((a, b) => PLBetsData.dateKey(b.date) - PLBetsData.dateKey(a.date));
     }
 
     switch (sortType) {
         case 'newest':
-            return filtered.sort((a, b) => new Date(b.date) - new Date(a.date));
+            return filtered.sort((a, b) => PLBetsData.dateKey(b.date) - PLBetsData.dateKey(a.date));
         case 'oldest':
-            return filtered.sort((a, b) => new Date(a.date) - new Date(b.date));
+            return filtered.sort((a, b) => PLBetsData.dateKey(a.date) - PLBetsData.dateKey(b.date));
         case 'odds-high':
             return filtered.sort((a, b) => parseFloat(b.odds) - parseFloat(a.odds));
         case 'odds-low':
@@ -190,11 +156,10 @@ function applyFadeIn(gridId) {
 }
 
 function updateStats(bets) {
-    const total = bets.length;
-    const wins = bets.filter(b => b.results && b.results.toLowerCase() === 'win').length;
-    const winPct = total > 0 ? ((wins / total) * 100).toFixed(1) : 0;
-    const units = bets.reduce((sum, b) => sum + (parseFloat(b.units) || 0), 0);
-    const roi = total > 0 ? ((units / total) * 100).toFixed(1) : 0;
+    const metrics = PLBetsData.stats(bets);
+    const {total, wins, units} = metrics;
+    const winPct = metrics.winRate.toFixed(1);
+    const roi = metrics.roi.toFixed(1);
 
     const totalEl = document.getElementById('stat-total');
     const winsEl = document.getElementById('stat-wins');
@@ -222,15 +187,16 @@ function updateStats(bets) {
             const leagueName = currentSort === 'league-pl' ? 'Premier League' : 
                                currentSort === 'league-cl' ? 'Champions League' : 'Europa League';
             if (currentSearch) {
-                countEl.textContent = `Showing ${total} result${total !== 1 ? 's' : ''} for "${currentSearch}" in ${leagueName}`;
+                countEl.textContent = `Showing ${bets.length} result${total !== 1 ? 's' : ''} for "${currentSearch}" in ${leagueName}`;
             } else {
-                countEl.textContent = `Showing ${total} bets in ${leagueName}`;
+                countEl.textContent = `Showing ${bets.length} bets in ${leagueName}`;
             }
         } else if (currentSearch) {
-            countEl.textContent = `Showing ${total} result${total !== 1 ? 's' : ''} for "${currentSearch}"`;
+            countEl.textContent = `Showing ${bets.length} result${total !== 1 ? 's' : ''} for "${currentSearch}"`;
         } else {
-            countEl.textContent = `Showing all ${total} bets`;
+            countEl.textContent = `Showing all ${bets.length} bets`;
         }
+        if (metrics.pending) countEl.textContent += ` (${metrics.pending} pending, excluded from statistics)`;
     }
 }
 
@@ -254,22 +220,11 @@ function loadBetLog() {
         logGrid.innerHTML = '<div class="loading-spinner"><div class="spinner"></div></div>';
     }
 
-    fetch(BETLOG_URL + '?t=' + Date.now())
-        .then(r => {
-            if (!r.ok) throw new Error('HTTP ' + r.status);
-            return r.text();
-        })
-        .then(text => {
-            allBets = parseCSV(text);
-            renderBets();
-        })
-        .catch(err => {
-            console.error('Error loading betlog.csv:', err);
-            const totalEl = document.getElementById('stat-total');
-            if (totalEl) totalEl.textContent = 'ERR';
-            const logGrid = document.getElementById('log-grid');
-            if (logGrid) logGrid.innerHTML = '<p style="color:#555;text-align:center;padding:40px;">Failed to load bets</p>';
-        });
+    PLBetsData.load().catch(() => {
+        const total = document.getElementById('stat-total');
+        if (total) total.textContent = 'ERR';
+        if (logGrid) logGrid.textContent = 'Could not load bets. Please refresh to try again.';
+    });
 }
 
 // Event listeners
@@ -293,3 +248,4 @@ document.addEventListener('DOMContentLoaded', function() {
 
     loadBetLog();
 });
+window.addEventListener('plbets:data', e => { allBets = e.detail.bets.map(PLBetsData.publicBet); renderBets(); });

@@ -622,3 +622,9 @@ footer a {
         transform: translateY(0);
     }
 }
+/* Additional settlement states; existing card styles remain unchanged. */
+.bet-card.void { border-top-color: #888; }
+.bet-card.cashout { border-top-color: #d9b45b; }
+.result.void { color: #aaa; }
+.result.cashout { color: #d9b45b; }
+.bet-card.cashout .odds-line { gap: 8px; flex-wrap: wrap; }

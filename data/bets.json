@@ -1,0 +1,1826 @@
+{
+  "version": 1,
+  "updatedAt": null,
+  "bets": [
+    {
+      "id": "legacy-betlog-0001",
+      "date": "2026-03-10",
+      "league": "CL",
+      "match": "Galatasaray vs Liverpool",
+      "analysis": "",
+      "odds": 1.55,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 2,
+        "fields": {
+          "Date": "2026-03-10",
+          "League": "CL",
+          "Match": "Galatasaray vs Liverpool",
+          "Analysis": "",
+          "Odds": "1.55",
+          "Market": "BTTS Yes",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0002",
+      "date": "2026-03-10",
+      "league": "CL",
+      "match": "Atalanta vs Bayern Munich",
+      "analysis": "",
+      "odds": 2.7,
+      "market": "1x2 & BTTS - Bayern Munich & Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 3,
+        "fields": {
+          "Date": "2026-03-10",
+          "League": "CL",
+          "Match": "Atalanta vs Bayern Munich",
+          "Analysis": "",
+          "Odds": "2.70",
+          "Market": "1x2 & BTTS - Bayern Munich & Yes",
+          "Results": "Win",
+          "Units": "+1.70"
+        }
+      },
+      "recordedProfit": 1.7
+    },
+    {
+      "id": "legacy-betlog-0003",
+      "date": "2026-03-10",
+      "league": "CL",
+      "match": "Atletico Madrid vs Tottenham",
+      "analysis": "",
+      "odds": 1.5,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 4,
+        "fields": {
+          "Date": "2026-03-10",
+          "League": "CL",
+          "Match": "Atletico Madrid vs Tottenham",
+          "Analysis": "",
+          "Odds": "1.50",
+          "Market": "BTTS Yes",
+          "Results": "Win",
+          "Units": "+0.50"
+        }
+      },
+      "recordedProfit": 0.5
+    },
+    {
+      "id": "legacy-betlog-0004",
+      "date": "2026-03-14",
+      "league": "PL",
+      "match": "Chelsea vs Newcastle",
+      "analysis": "",
+      "odds": 1.65,
+      "market": "Total & BTTS - Over 2.5 & Yes",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 5,
+        "fields": {
+          "Date": "2026-03-14",
+          "League": "PL",
+          "Match": "Chelsea vs Newcastle",
+          "Analysis": "",
+          "Odds": "1.65",
+          "Market": "Total & BTTS - Over 2.5 & Yes",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0005",
+      "date": "2026-03-14",
+      "league": "PL",
+      "match": "Arsenal vs Everton",
+      "analysis": "",
+      "odds": 1.95,
+      "market": "1x2 & Total - Arsenal  & Under 3.5",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 6,
+        "fields": {
+          "Date": "2026-03-14",
+          "League": "PL",
+          "Match": "Arsenal vs Everton",
+          "Analysis": "",
+          "Odds": "1.95",
+          "Market": "1x2 & Total - Arsenal  & Under 3.5",
+          "Results": "Win",
+          "Units": "+0.95"
+        }
+      },
+      "recordedProfit": 0.95
+    },
+    {
+      "id": "legacy-betlog-0006",
+      "date": "2026-03-14",
+      "league": "PL",
+      "match": "Sunderland vs Brighton",
+      "analysis": "",
+      "odds": 1.45,
+      "market": "Sunderland Over 0.5",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 7,
+        "fields": {
+          "Date": "2026-03-14",
+          "League": "PL",
+          "Match": "Sunderland vs Brighton",
+          "Analysis": "",
+          "Odds": "1.45",
+          "Market": "Sunderland Over 0.5",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0007",
+      "date": "2026-03-14",
+      "league": "PL",
+      "match": "West Ham vs Man City",
+      "analysis": "",
+      "odds": 1.57,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 8,
+        "fields": {
+          "Date": "2026-03-14",
+          "League": "PL",
+          "Match": "West Ham vs Man City",
+          "Analysis": "",
+          "Odds": "1.57",
+          "Market": "BTTS Yes",
+          "Results": "Win",
+          "Units": "+0.57"
+        }
+      },
+      "recordedProfit": 0.57
+    },
+    {
+      "id": "legacy-betlog-0008",
+      "date": "2026-03-15",
+      "league": "PL",
+      "match": "Man United vs Aston Villa",
+      "analysis": "",
+      "odds": 1.69,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 9,
+        "fields": {
+          "Date": "2026-03-15",
+          "League": "PL",
+          "Match": "Man United vs Aston Villa",
+          "Analysis": "",
+          "Odds": "1.69",
+          "Market": "BTTS Yes",
+          "Results": "Win",
+          "Units": "+0.69"
+        }
+      },
+      "recordedProfit": 0.69
+    },
+    {
+      "id": "legacy-betlog-0009",
+      "date": "2026-03-15",
+      "league": "PL",
+      "match": "Liverpool vs Tottenham",
+      "analysis": "",
+      "odds": 2.0,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 10,
+        "fields": {
+          "Date": "2026-03-15",
+          "League": "PL",
+          "Match": "Liverpool vs Tottenham",
+          "Analysis": "",
+          "Odds": "2.00",
+          "Market": "BTTS Yes",
+          "Results": "Win",
+          "Units": "+2.00"
+        }
+      },
+      "recordedProfit": 2.0
+    },
+    {
+      "id": "legacy-betlog-0010",
+      "date": "2026-03-16",
+      "league": "PL",
+      "match": "Brentford vs Wolves",
+      "analysis": "",
+      "odds": 1.6,
+      "market": "Wolves Over 0.5",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 11,
+        "fields": {
+          "Date": "2026-03-16",
+          "League": "PL",
+          "Match": "Brentford vs Wolves",
+          "Analysis": "",
+          "Odds": "1.60",
+          "Market": "Wolves Over 0.5",
+          "Results": "Win",
+          "Units": "+0.60"
+        }
+      },
+      "recordedProfit": 0.6
+    },
+    {
+      "id": "legacy-betlog-0011",
+      "date": "2026-03-17",
+      "league": "CL",
+      "match": "Arsenal vs Leverkusen",
+      "analysis": "",
+      "odds": 1.3,
+      "market": "Arsenal 1x2",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 12,
+        "fields": {
+          "Date": "2026-03-17",
+          "League": "CL",
+          "Match": "Arsenal vs Leverkusen",
+          "Analysis": "",
+          "Odds": "1.30",
+          "Market": "Arsenal 1x2",
+          "Results": "Win",
+          "Units": "+0.30"
+        }
+      },
+      "recordedProfit": 0.3
+    },
+    {
+      "id": "legacy-betlog-0012",
+      "date": "2026-03-17",
+      "league": "CL",
+      "match": "Chelsea vs PSG",
+      "analysis": "",
+      "odds": 2.12,
+      "market": "Chelsea 1x2",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 13,
+        "fields": {
+          "Date": "2026-03-17",
+          "League": "CL",
+          "Match": "Chelsea vs PSG",
+          "Analysis": "",
+          "Odds": "2.12",
+          "Market": "Chelsea 1x2",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0013",
+      "date": "2026-03-17",
+      "league": "CL",
+      "match": "Sporting vs Bodo/Glimt",
+      "analysis": "",
+      "odds": 1.76,
+      "market": "Sporting Handicap -1",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 14,
+        "fields": {
+          "Date": "2026-03-17",
+          "League": "CL",
+          "Match": "Sporting vs Bodo/Glimt",
+          "Analysis": "",
+          "Odds": "1.76",
+          "Market": "Sporting Handicap -1",
+          "Results": "Win",
+          "Units": "+0.76"
+        }
+      },
+      "recordedProfit": 0.76
+    },
+    {
+      "id": "legacy-betlog-0014",
+      "date": "2026-03-18",
+      "league": "CL",
+      "match": "Barcelona vs Newcastle",
+      "analysis": "",
+      "odds": 1.59,
+      "market": "Barcelona 1x2",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 15,
+        "fields": {
+          "Date": "2026-03-18",
+          "League": "CL",
+          "Match": "Barcelona vs Newcastle",
+          "Analysis": "",
+          "Odds": "1.59",
+          "Market": "Barcelona 1x2",
+          "Results": "Win",
+          "Units": "+0.59"
+        }
+      },
+      "recordedProfit": 0.59
+    },
+    {
+      "id": "legacy-betlog-0015",
+      "date": "2026-03-18",
+      "league": "CL",
+      "match": "Liverpool vs Galatasaray",
+      "analysis": "",
+      "odds": 2.35,
+      "market": "1x2 & BTTS - Liverpool & Yes",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 16,
+        "fields": {
+          "Date": "2026-03-18",
+          "League": "CL",
+          "Match": "Liverpool vs Galatasaray",
+          "Analysis": "",
+          "Odds": "2.35",
+          "Market": "1x2 & BTTS - Liverpool & Yes",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0016",
+      "date": "2026-03-18",
+      "league": "CL",
+      "match": "Tottenham vs Atletico Madrid",
+      "analysis": "",
+      "odds": 4.2,
+      "market": "1x2 & BTTS - Atletico Madrid & Yes",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 17,
+        "fields": {
+          "Date": "2026-03-18",
+          "League": "CL",
+          "Match": "Tottenham vs Atletico Madrid",
+          "Analysis": "",
+          "Odds": "4.20",
+          "Market": "1x2 & BTTS - Atletico Madrid & Yes",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0017",
+      "date": "2026-03-18",
+      "league": "CL",
+      "match": "Bayern vs Atalanta",
+      "analysis": "",
+      "odds": 2.35,
+      "market": "1x2 & BTTS - Bayern & Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 18,
+        "fields": {
+          "Date": "2026-03-18",
+          "League": "CL",
+          "Match": "Bayern vs Atalanta",
+          "Analysis": "",
+          "Odds": "2.35",
+          "Market": "1x2 & BTTS - Bayern & Yes",
+          "Results": "Win",
+          "Units": "+1.35"
+        }
+      },
+      "recordedProfit": 1.35
+    },
+    {
+      "id": "legacy-betlog-0018",
+      "date": "2026-03-19",
+      "league": "EL",
+      "match": "Lyon vs Celta Vigo",
+      "analysis": "",
+      "odds": 1.9,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 19,
+        "fields": {
+          "Date": "2026-03-19",
+          "League": "EL",
+          "Match": "Lyon vs Celta Vigo",
+          "Analysis": "",
+          "Odds": "1.90",
+          "Market": "BTTS Yes",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0019",
+      "date": "2026-03-19",
+      "league": "EL",
+      "match": "Aston Villa vs LOSC Lille",
+      "analysis": "",
+      "odds": 1.69,
+      "market": "Aston Villa 1x2",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 20,
+        "fields": {
+          "Date": "2026-03-19",
+          "League": "EL",
+          "Match": "Aston Villa vs LOSC Lille",
+          "Analysis": "",
+          "Odds": "1.69",
+          "Market": "Aston Villa 1x2",
+          "Results": "Win",
+          "Units": "+0.69"
+        }
+      },
+      "recordedProfit": 0.69
+    },
+    {
+      "id": "legacy-betlog-0020",
+      "date": "2026-03-20",
+      "league": "PL",
+      "match": "Bournemouth vs Man United",
+      "analysis": "",
+      "odds": 2.22,
+      "market": "Man United 1x2",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 21,
+        "fields": {
+          "Date": "2026-03-20",
+          "League": "PL",
+          "Match": "Bournemouth vs Man United",
+          "Analysis": "",
+          "Odds": "2.22",
+          "Market": "Man United 1x2",
+          "Results": "Win",
+          "Units": "+1.22"
+        }
+      },
+      "recordedProfit": 1.22
+    },
+    {
+      "id": "legacy-betlog-0021",
+      "date": "2026-03-21",
+      "league": "PL",
+      "match": "Everton vs Chelsea",
+      "analysis": "",
+      "odds": 3.35,
+      "market": "Everton 1x2",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 22,
+        "fields": {
+          "Date": "2026-03-21",
+          "League": "PL",
+          "Match": "Everton vs Chelsea",
+          "Analysis": "",
+          "Odds": "3.35",
+          "Market": "Everton 1x2",
+          "Results": "Win",
+          "Units": "+3.35"
+        }
+      },
+      "recordedProfit": 3.35
+    },
+    {
+      "id": "legacy-betlog-0022",
+      "date": "2026-03-22",
+      "league": "PL",
+      "match": "Aston Villa vs West Ham",
+      "analysis": "",
+      "odds": 1.72,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 23,
+        "fields": {
+          "Date": "2026-03-22",
+          "League": "PL",
+          "Match": "Aston Villa vs West Ham",
+          "Analysis": "",
+          "Odds": "1.72",
+          "Market": "BTTS Yes",
+          "Results": "Win",
+          "Units": "+0.72"
+        }
+      },
+      "recordedProfit": 0.72
+    },
+    {
+      "id": "legacy-betlog-0023",
+      "date": "2026-03-22",
+      "league": "PL",
+      "match": "Aston Villa vs West Ham",
+      "analysis": "",
+      "odds": 1.97,
+      "market": "Aston Villa 1x2",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 24,
+        "fields": {
+          "Date": "2026-03-22",
+          "League": "PL",
+          "Match": "Aston Villa vs West Ham",
+          "Analysis": "",
+          "Odds": "1.97",
+          "Market": "Aston Villa 1x2",
+          "Results": "Win",
+          "Units": "+0.97"
+        }
+      },
+      "recordedProfit": 0.97
+    },
+    {
+      "id": "legacy-betlog-0024",
+      "date": "2026-03-22",
+      "league": "PL",
+      "match": "Tottenham vs Forest",
+      "analysis": "",
+      "odds": 3.1,
+      "market": "Forest 1x2",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 25,
+        "fields": {
+          "Date": "2026-03-22",
+          "League": "PL",
+          "Match": "Tottenham vs Forest",
+          "Analysis": "",
+          "Odds": "3.10",
+          "Market": "Forest 1x2",
+          "Results": "Win",
+          "Units": "+2.10"
+        }
+      },
+      "recordedProfit": 2.1
+    },
+    {
+      "id": "legacy-betlog-0025",
+      "date": "2026-03-22",
+      "league": "PL",
+      "match": "Newcastle vs Sunderland",
+      "analysis": "",
+      "odds": 1.88,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 26,
+        "fields": {
+          "Date": "2026-03-22",
+          "League": "PL",
+          "Match": "Newcastle vs Sunderland",
+          "Analysis": "",
+          "Odds": "1.88",
+          "Market": "BTTS Yes",
+          "Results": "Win",
+          "Units": "+0.88"
+        }
+      },
+      "recordedProfit": 0.88
+    },
+    {
+      "id": "legacy-betlog-0026",
+      "date": "2026-04-07",
+      "league": "CL",
+      "match": "Real Madrid vs Bayern Munich",
+      "analysis": "",
+      "odds": 2.42,
+      "market": "Bayern Munich 1x2",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 27,
+        "fields": {
+          "Date": "2026-04-07",
+          "League": "CL",
+          "Match": "Real Madrid vs Bayern Munich",
+          "Analysis": "",
+          "Odds": "2.42",
+          "Market": "Bayern Munich 1x2",
+          "Results": "Win",
+          "Units": "+1.42"
+        }
+      },
+      "recordedProfit": 1.42
+    },
+    {
+      "id": "legacy-betlog-0027",
+      "date": "2026-04-07",
+      "league": "CL",
+      "match": "Sporting vs Arsenal",
+      "analysis": "",
+      "odds": 1.78,
+      "market": "Arsenal 1x2",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 28,
+        "fields": {
+          "Date": "2026-04-07",
+          "League": "CL",
+          "Match": "Sporting vs Arsenal",
+          "Analysis": "",
+          "Odds": "1.78",
+          "Market": "Arsenal 1x2",
+          "Results": "Win",
+          "Units": "+1.78"
+        }
+      },
+      "recordedProfit": 1.78
+    },
+    {
+      "id": "legacy-betlog-0028",
+      "date": "2026-04-12",
+      "league": "PL",
+      "match": "Sunderland vs Tottenham",
+      "analysis": "",
+      "odds": 2.72,
+      "market": "Sunderland 1x2",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 29,
+        "fields": {
+          "Date": "2026-04-12",
+          "League": "PL",
+          "Match": "Sunderland vs Tottenham",
+          "Analysis": "",
+          "Odds": "2.72",
+          "Market": "Sunderland 1x2",
+          "Results": "Win",
+          "Units": "+1.72"
+        }
+      },
+      "recordedProfit": 1.72
+    },
+    {
+      "id": "legacy-betlog-0029",
+      "date": "2026-04-11",
+      "league": "PL",
+      "match": "Liverpool vs Fulham",
+      "analysis": "",
+      "odds": 5.0,
+      "market": "Fulham 1x2",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 30,
+        "fields": {
+          "Date": "2026-04-11",
+          "League": "PL",
+          "Match": "Liverpool vs Fulham",
+          "Analysis": "",
+          "Odds": "5.00",
+          "Market": "Fulham 1x2",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0030",
+      "date": "2026-04-18",
+      "league": "PL",
+      "match": "Leeds vs Wolves",
+      "analysis": "Leeds favor in form and wolves have scored 6 in the last 8 games.",
+      "odds": 1.94,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 31,
+        "fields": {
+          "Date": "2026-04-18",
+          "League": "PL",
+          "Match": "Leeds vs Wolves",
+          "Analysis": "Leeds favor in form and wolves have scored 6 in the last 8 games.",
+          "Odds": "1.94",
+          "Market": "BTTS Yes",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0031",
+      "date": "2026-04-18",
+      "league": "PL",
+      "match": "Tottenham vs Brighton",
+      "analysis": "Tottenham 100+ days without win. Market overvalues name.",
+      "odds": 2.4,
+      "market": "Brighton",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 32,
+        "fields": {
+          "Date": "2026-04-18",
+          "League": "PL",
+          "Match": "Tottenham vs Brighton",
+          "Analysis": "Tottenham 100+ days without win. Market overvalues name.",
+          "Odds": "2.40",
+          "Market": "Brighton",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0032",
+      "date": "2026-04-18",
+      "league": "PL",
+      "match": "Chelsea vs Man United",
+      "analysis": "United lead BTTS stats. Chelsea close behind. Both with leaking defenses.",
+      "odds": 1.82,
+      "market": "BTTS Yes & Over 2.5",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 33,
+        "fields": {
+          "Date": "2026-04-18",
+          "League": "PL",
+          "Match": "Chelsea vs Man United",
+          "Analysis": "United lead BTTS stats. Chelsea close behind. Both with leaking defenses.",
+          "Odds": "1.82",
+          "Market": "BTTS Yes & Over 2.5",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0033",
+      "date": "19 Apr 2026",
+      "league": "PL",
+      "match": "Aston Villa vs Sunderland",
+      "analysis": "Sunderland with the better form and undervalue against high scoring Aston Villa.",
+      "odds": 1.93,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 34,
+        "fields": {
+          "Date": "19 Apr 2026",
+          "League": "PL",
+          "Match": "Aston Villa vs Sunderland",
+          "Analysis": "Sunderland with the better form and undervalue against high scoring Aston Villa.",
+          "Odds": "1.93",
+          "Market": "BTTS Yes",
+          "Results": "Win",
+          "Units": "+0.93"
+        }
+      },
+      "recordedProfit": 0.93
+    },
+    {
+      "id": "legacy-betlog-0034",
+      "date": "19 Apr 2026",
+      "league": "PL",
+      "match": "Everton vs Liverpool",
+      "analysis": "Everton strong in defenses against a poor Liverpool team.",
+      "odds": 1.96,
+      "market": "Under 2.5",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 35,
+        "fields": {
+          "Date": "19 Apr 2026",
+          "League": "PL",
+          "Match": "Everton vs Liverpool",
+          "Analysis": "Everton strong in defenses against a poor Liverpool team.",
+          "Odds": "1.96",
+          "Market": "Under 2.5",
+          "Results": "Loss",
+          "Units": "-1"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0035",
+      "date": "19 Apr 2026",
+      "league": "PL",
+      "match": "Man City vs Arsenal",
+      "analysis": "Man City tends to dominate possesion and chances at home.",
+      "odds": 1.9,
+      "market": "Man City",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 36,
+        "fields": {
+          "Date": "19 Apr 2026",
+          "League": "PL",
+          "Match": "Man City vs Arsenal",
+          "Analysis": "Man City tends to dominate possesion and chances at home.",
+          "Odds": "1.90",
+          "Market": "Man City",
+          "Results": "Win",
+          "Units": "+0.9"
+        }
+      },
+      "recordedProfit": 0.9
+    },
+    {
+      "id": "legacy-betlog-0036",
+      "date": "20 Apr 2026",
+      "league": "PL",
+      "match": "Crystal Palace vs West Ham",
+      "analysis": "Both teams conceding goals consistantly whilst scoring regularly.",
+      "odds": 1.72,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 37,
+        "fields": {
+          "Date": "20 Apr 2026",
+          "League": "Pl",
+          "Match": "Crystal Palace vs West Ham",
+          "Analysis": "Both teams conceding goals consistantly whilst scoring regularly.",
+          "Odds": "1.72",
+          "Market": "BTTS Yes",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0037",
+      "date": "21 Apr 2026",
+      "league": "PL",
+      "match": "Brighton vs Chelsea",
+      "analysis": "Brighton draw no bet because they’re strong at home while Chelsea’s inconsistent form makes them unreliable away from home.",
+      "odds": 1.89,
+      "market": "Brighton Draw no Bet",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 38,
+        "fields": {
+          "Date": "21 Apr 2026",
+          "League": "PL",
+          "Match": "Brighton vs Chelsea",
+          "Analysis": "Brighton draw no bet because they’re strong at home while Chelsea’s inconsistent form makes them unreliable away from home.",
+          "Odds": "1.89",
+          "Market": "Brighton Draw no Bet",
+          "Results": "Win",
+          "Units": "+0.89"
+        }
+      },
+      "recordedProfit": 0.89
+    },
+    {
+      "id": "legacy-betlog-0038",
+      "date": "22 Apr 2026",
+      "league": "PL",
+      "match": "Bournemouth vs Leeds",
+      "analysis": "Draw because both Bournemouth and Leeds have similar form and defensive records making a closely contested game likely.",
+      "odds": 3.7,
+      "market": "Draw",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 39,
+        "fields": {
+          "Date": "22 Apr 2026",
+          "League": "PL",
+          "Match": "Bournemouth vs Leeds",
+          "Analysis": "Draw because both Bournemouth and Leeds have similar form and defensive records making a closely contested game likely.",
+          "Odds": "3.70",
+          "Market": "Draw",
+          "Results": "Win",
+          "Units": "+2.70"
+        }
+      },
+      "recordedProfit": 2.7
+    },
+    {
+      "id": "legacy-betlog-0039",
+      "date": "24 Apr 2026",
+      "league": "PL",
+      "match": "Sunderland vs Forest",
+      "analysis": "Sunderland to win because they’re strong at home and create more chances while Forest have struggled for consistency away.",
+      "odds": 2.9,
+      "market": "Sunderland",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 40,
+        "fields": {
+          "Date": "24 Apr 2026",
+          "League": "PL",
+          "Match": "Sunderland vs Forest",
+          "Analysis": "Sunderland to win because they’re strong at home and create more chances while Forest have struggled for consistency away.",
+          "Odds": "2.90",
+          "Market": "Sunderland",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0040",
+      "date": "25 Apr 2026",
+      "league": "PL",
+      "match": "Fulham vs Aston Villa",
+      "analysis": "Aston Villa to win because they have stronger overall form and a higher goals-per-game average while Fulham concede regularly against top sides.",
+      "odds": 2.74,
+      "market": "Aston Villa",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 41,
+        "fields": {
+          "Date": "25 Apr 2026",
+          "League": "PL",
+          "Match": "Fulham vs Aston Villa",
+          "Analysis": "Aston Villa to win because they have stronger overall form and a higher goals-per-game average while Fulham concede regularly against top sides.",
+          "Odds": "2.74",
+          "Market": "Aston Villa",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0041",
+      "date": "25 Apr 2026",
+      "league": "PL",
+      "match": "Liverpool vs Crystal Palace",
+      "analysis": "Crystal Palace are backed to beat Liverpool as they have a strong defence this season and have already beaten them twice showing a clear matchup edge",
+      "odds": 6.6,
+      "market": "Crystal Palace",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 42,
+        "fields": {
+          "Date": "25 Apr 2026",
+          "League": "PL",
+          "Match": "Liverpool vs Crystal Palace",
+          "Analysis": "Crystal Palace are backed to beat Liverpool as they have a strong defence this season and have already beaten them twice showing a clear matchup edge",
+          "Odds": "6.60",
+          "Market": "Crystal Palace",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0042",
+      "date": "25 Apr 2026",
+      "league": "PL",
+      "match": "Liverpool vs Crystal Palace",
+      "analysis": "Crystal Palace vs Liverpool both teams to score is backed as Liverpool are one of the highest scoring sides this season while Palace have already beaten them twice and regularly create chances at home making goals at both ends likely",
+      "odds": 1.63,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 43,
+        "fields": {
+          "Date": "25 Apr 2026",
+          "League": "PL",
+          "Match": "Liverpool vs Crystal Palace",
+          "Analysis": "Crystal Palace vs Liverpool both teams to score is backed as Liverpool are one of the highest scoring sides this season while Palace have already beaten them twice and regularly create chances at home making goals at both ends likely",
+          "Odds": "1.63",
+          "Market": "BTTS Yes",
+          "Results": "Win",
+          "Units": "+0.63"
+        }
+      },
+      "recordedProfit": 0.63
+    },
+    {
+      "id": "legacy-betlog-0043",
+      "date": "25 Apr 2026",
+      "league": "PL",
+      "match": "Wolves vs Tottenham",
+      "analysis": "Wolves are backed to win as they have been strong in this half of the season while Tottenham have not won in over 100 days and continue to struggle defensively",
+      "odds": 3.5,
+      "market": "Wolves Draw no Bet",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 44,
+        "fields": {
+          "Date": "25 Apr 2026",
+          "League": "PL",
+          "Match": "Wolves vs Tottenham",
+          "Analysis": "Wolves are backed to win as they have been strong in this half of the season while Tottenham have not won in over 100 days and continue to struggle defensively",
+          "Odds": "3.50",
+          "Market": "Wolves Draw no Bet",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0044",
+      "date": "25 Apr 2026",
+      "league": "PL",
+      "match": "West Ham vs Everton",
+      "analysis": "Everton to win & under 2.5 goals because they rely on a compact defence and low-scoring games while West Ham struggle for consistent attacking output.",
+      "odds": 6.25,
+      "market": "Everton & Under 2.5",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 45,
+        "fields": {
+          "Date": "25 Apr 2026",
+          "League": "PL",
+          "Match": "West Ham vs Everton",
+          "Analysis": "Everton to win & under 2.5 goals because they rely on a compact defence and low-scoring games while West Ham struggle for consistent attacking output.",
+          "Odds": "6.25",
+          "Market": "Everton & Under 2.5",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0045",
+      "date": "25 Apr 2026",
+      "league": "PL",
+      "match": "Arsenal vs Newcastle",
+      "analysis": "Arsenal vs Newcastle United is backed for BTTS as both sides have been consistent scorers this season and regularly create high chances which makes goals at both ends likely.",
+      "odds": 1.78,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 46,
+        "fields": {
+          "Date": "25 Apr 2026",
+          "League": "PL",
+          "Match": "Arsenal vs Newcastle",
+          "Analysis": "Arsenal vs Newcastle United is backed for BTTS as both sides have been consistent scorers this season and regularly create high chances which makes goals at both ends likely.",
+          "Odds": "1.78",
+          "Market": "BTTS Yes",
+          "Results": "Win",
+          "Units": "+0.78"
+        }
+      },
+      "recordedProfit": 0.78
+    },
+    {
+      "id": "legacy-betlog-0046",
+      "date": "26 Apr 2026",
+      "league": "PL",
+      "match": "Chelsea vs Leeds",
+      "analysis": "Chelsea vs Leeds United draw is backed as both sides are in poor form this season and struggle for consistency which makes a stalemate likely",
+      "odds": 3.55,
+      "market": "Draw",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 47,
+        "fields": {
+          "Date": "26 Apr 2026",
+          "League": "PL",
+          "Match": "Chelsea vs Leeds",
+          "Analysis": "Chelsea vs Leeds United draw is backed as both sides are in poor form this season and struggle for consistency which makes a stalemate likely",
+          "Odds": "3.55",
+          "Market": "Draw",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0047",
+      "date": "27 Apr 2026",
+      "league": "PL",
+      "match": "Man United vs Brentford",
+      "analysis": "Man United vs Brentford both teams to score is backed as United have conceded in most league games this season and Brentford average over a goal per game while also conceding regularly making goals at both ends likely",
+      "odds": 1.57,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 48,
+        "fields": {
+          "Date": "27 Apr 2026",
+          "League": "PL",
+          "Match": "Man United vs Brentford",
+          "Analysis": "Man United vs Brentford both teams to score is backed as United have conceded in most league games this season and Brentford average over a goal per game while also conceding regularly making goals at both ends likely",
+          "Odds": "1.57",
+          "Market": "BTTS Yes",
+          "Results": "Win",
+          "Units": "+0.57"
+        }
+      },
+      "recordedProfit": 0.57
+    },
+    {
+      "id": "legacy-betlog-0048",
+      "date": "28 Apr 2026",
+      "league": "CL",
+      "match": "PSG vs Bayern Munich",
+      "analysis": "Bayern average well over 2 goals per game and consistantly create hight quality chances even against top opposition",
+      "odds": 1.99,
+      "market": "Bayern Munich Over 1.5",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 49,
+        "fields": {
+          "Date": "28 Apr 2026",
+          "League": "CL",
+          "Match": "PSG vs Bayern Munich",
+          "Analysis": "Bayern average well over 2 goals per game and consistantly create hight quality chances even against top opposition",
+          "Odds": "1.99",
+          "Market": "Bayern Munich Over 1.5",
+          "Results": "Win",
+          "Units": "+0.99"
+        }
+      },
+      "recordedProfit": 0.99
+    },
+    {
+      "id": "legacy-betlog-0049",
+      "date": "29 Apr 2026",
+      "league": "CL",
+      "match": "Atletico Madrid vs Arsenal",
+      "analysis": "Atlético Madrid vs Arsenal both teams to score is backed as Arsenal are one of the highest scoring sides this season while Atlético have been strong at home and consistently find the net making goals at both ends likely",
+      "odds": 1.93,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 50,
+        "fields": {
+          "Date": "29 Apr 2026",
+          "League": "CL",
+          "Match": "Atletico Madrid vs Arsenal",
+          "Analysis": "Atlético Madrid vs Arsenal both teams to score is backed as Arsenal are one of the highest scoring sides this season while Atlético have been strong at home and consistently find the net making goals at both ends likely",
+          "Odds": "1.93",
+          "Market": "BTTS Yes",
+          "Results": "Win",
+          "Units": "+0.93"
+        }
+      },
+      "recordedProfit": 0.93
+    },
+    {
+      "id": "legacy-betlog-0050",
+      "date": "30 Apr 2026",
+      "league": "EL",
+      "match": "Forest vs Aston Villa",
+      "analysis": "Aston Villa average close to 2 goals per game while Forest concede around 1.7 per match. Villa have a strong record against bottom half teams and Forest have a low clean sheet rate which supports an away win",
+      "odds": 2.1,
+      "market": "Aston Villa Draw no bet",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 51,
+        "fields": {
+          "Date": "30 Apr 2026",
+          "League": "EL",
+          "Match": "Forest vs Aston Villa",
+          "Analysis": "Aston Villa average close to 2 goals per game while Forest concede around 1.7 per match. Villa have a strong record against bottom half teams and Forest have a low clean sheet rate which supports an away win",
+          "Odds": "2.10",
+          "Market": "Aston Villa Draw no bet",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0051",
+      "date": "30 Apr 2026",
+      "league": "EL",
+      "match": "SC Braga vs Freiburg",
+      "analysis": "SC Braga are strong at home averaging over 2 goals per game and creating high chance volume. Freiburg struggle more away from home scoring closer to 1 goal per game which supports a Braga home win",
+      "odds": 2.48,
+      "market": "Braga",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 52,
+        "fields": {
+          "Date": "30 Apr 2026",
+          "League": "EL",
+          "Match": "SC Braga vs Freiburg",
+          "Analysis": "SC Braga are strong at home averaging over 2 goals per game and creating high chance volume. Freiburg struggle more away from home scoring closer to 1 goal per game which supports a Braga home win",
+          "Odds": "2.48",
+          "Market": "Braga",
+          "Results": "Win",
+          "Units": "+2.48"
+        }
+      },
+      "recordedProfit": 2.48
+    },
+    {
+      "id": "legacy-betlog-0052",
+      "date": "02 May 2026",
+      "league": "PL",
+      "match": "Brentford vs West Ham",
+      "analysis": "Brentford’s strong home form combined with their dominant head-to-head record against West Ham makes this a solid pick. West Ham’s poor defensive record away from home further supports a Brentford win despite slightly mixed recent form",
+      "odds": 2.08,
+      "market": "Brentford",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 53,
+        "fields": {
+          "Date": "02 May 2026",
+          "League": "PL",
+          "Match": "Brentford vs West Ham",
+          "Analysis": "Brentford’s strong home form combined with their dominant head-to-head record against West Ham makes this a solid pick. West Ham’s poor defensive record away from home further supports a Brentford win despite slightly mixed recent form",
+          "Odds": "2.08",
+          "Market": "Brentford",
+          "Results": "Win",
+          "Units": "+1.08"
+        }
+      },
+      "recordedProfit": 1.08
+    },
+    {
+      "id": "legacy-betlog-0053",
+      "date": "02 May 2026",
+      "league": "PL",
+      "match": "Wolves vs Sunderland",
+      "analysis": "Sunderland’s solid defensive setup and ability to grind out results make draw no bet a smart value play. With Wolves struggling for consistency. This gives protection while still backing Sunderland to edge it",
+      "odds": 1.71,
+      "market": "Sunderland Draw no bet",
+      "stake": 1,
+      "result": "Void",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 54,
+        "fields": {
+          "Date": "02 May 2026",
+          "League": "PL",
+          "Match": "Wolves vs Sunderland",
+          "Analysis": "Sunderland’s solid defensive setup and ability to grind out results make draw no bet a smart value play. With Wolves struggling for consistency. This gives protection while still backing Sunderland to edge it",
+          "Odds": "1.71",
+          "Market": "Sunderland Draw no bet",
+          "Results": "Draw",
+          "Units": "+0.00"
+        }
+      },
+      "recordedProfit": 0.0
+    },
+    {
+      "id": "legacy-betlog-0054",
+      "date": "02 May 2026",
+      "league": "PL",
+      "match": "Newcastle vs Brighton",
+      "analysis": "Brighton’s attacking quality and ability to hurt top teams makes them a dangerous underdog here. If they’re clinical they have what it takes to beat Newcastle despite the tough away fixture",
+      "odds": 2.72,
+      "market": "Brighton",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 55,
+        "fields": {
+          "Date": "02 May 2026",
+          "League": "PL",
+          "Match": "Newcastle vs Brighton",
+          "Analysis": "Brighton’s attacking quality and ability to hurt top teams makes them a dangerous underdog here. If they’re clinical they have what it takes to beat Newcastle despite the tough away fixture",
+          "Odds": "2.72",
+          "Market": "Brighton",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0055",
+      "date": "02 May 2026",
+      "league": "PL",
+      "match": "Arsenal vs Fulham",
+      "analysis": "Arsenal’s control and defensive strength should see them win without the game becoming high scoring. Fulham’s cautious approach against top sides supports a lower scoring Arsenal victory",
+      "odds": 2.2,
+      "market": "Arsenal & under 3.5",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 56,
+        "fields": {
+          "Date": "02 May 2026",
+          "League": "PL",
+          "Match": "Arsenal vs Fulham",
+          "Analysis": "Arsenal’s control and defensive strength should see them win without the game becoming high scoring. Fulham’s cautious approach against top sides supports a lower scoring Arsenal victory",
+          "Odds": "2.20",
+          "Market": "Arsenal & under 3.5",
+          "Results": "Win",
+          "Units": "+2.20"
+        }
+      },
+      "recordedProfit": 2.2
+    },
+    {
+      "id": "legacy-betlog-0056",
+      "date": "03 May 2026",
+      "league": "PL",
+      "match": "Bournemouth vs Crystal Palace",
+      "analysis": "Both teams average around 1.5 goals per game and concede at similar rates. Bournemouth and Palace both have low clean sheet percentages which supports BTTS in this matchup",
+      "odds": 1.72,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 57,
+        "fields": {
+          "Date": "03 May 2026",
+          "League": "PL",
+          "Match": "Bournemouth vs Crystal Palace",
+          "Analysis": "Both teams average around 1.5 goals per game and concede at similar rates. Bournemouth and Palace both have low clean sheet percentages which supports BTTS in this matchup",
+          "Odds": "1.72",
+          "Market": "BTTS Yes",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0057",
+      "date": "03 May 2026",
+      "league": "PL",
+      "match": "Man United vs Liverpool",
+      "analysis": "Both teams average over 1.5 goals per game and consistently score in big matches. Liverpool’s recent poor form and defensive issues support a Manchester United win with both teams scoring",
+      "odds": 3.5,
+      "market": "Man United & BTTS Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 58,
+        "fields": {
+          "Date": "03 May 2026",
+          "League": "PL",
+          "Match": "Man United vs Liverpool",
+          "Analysis": "Both teams average over 1.5 goals per game and consistently score in big matches. Liverpool’s recent poor form and defensive issues support a Manchester United win with both teams scoring",
+          "Odds": "3.50",
+          "Market": "Man United & BTTS Yes",
+          "Results": "Win",
+          "Units": "+2.50"
+        }
+      },
+      "recordedProfit": 2.5
+    },
+    {
+      "id": "legacy-betlog-0058",
+      "date": "05 May 2026",
+      "league": "CL",
+      "match": "Arsenal vs Atletico Madrid",
+      "analysis": "Arsenal average close to 2 goals per game while Atletico matches are usually low scoring. Atletico’s defensive style keeps games tight which supports an Arsenal win under 3.5 goals",
+      "odds": 2.25,
+      "market": "Arsenal & under 3.5",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 59,
+        "fields": {
+          "Date": "05 May 2026",
+          "League": "CL",
+          "Match": "Arsenal vs Atletico Madrid",
+          "Analysis": "Arsenal average close to 2 goals per game while Atletico matches are usually low scoring. Atletico’s defensive style keeps games tight which supports an Arsenal win under 3.5 goals",
+          "Odds": "2.25",
+          "Market": "Arsenal & under 3.5",
+          "Results": "Win",
+          "Units": "+1.25"
+        }
+      },
+      "recordedProfit": 1.25
+    },
+    {
+      "id": "legacy-betlog-0059",
+      "date": "06 May 2026",
+      "league": "CL",
+      "match": "Bayern vs PSG",
+      "analysis": "Bayern average over 2.5 goals per game while PSG average around 2 and consistently score in big matches. Bayern’s attacking style often leads to both teams scoring which supports a home win with BTTS",
+      "odds": 2.3,
+      "market": "Bayern & BTTS Yes",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 60,
+        "fields": {
+          "Date": "06 May 2026",
+          "League": "CL",
+          "Match": "Bayern vs PSG",
+          "Analysis": "Bayern average over 2.5 goals per game while PSG average around 2 and consistently score in big matches. Bayern’s attacking style often leads to both teams scoring which supports a home win with BTTS",
+          "Odds": "2.30",
+          "Market": "Bayern & BTTS Yes",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0060",
+      "date": "03 May 2026",
+      "league": "PL",
+      "match": "Aston Villa vs Tottenham",
+      "analysis": "Aston Villa average close to 2 goals per game at home while Spurs concede regularly due to their attacking style. Villa’s strong home record supports a win in this matchup",
+      "odds": 2.24,
+      "market": "Aston Villa",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 61,
+        "fields": {
+          "Date": "03 May 2026",
+          "League": "PL",
+          "Match": "Aston Villa vs Tottenham",
+          "Analysis": "Aston Villa average close to 2 goals per game at home while Spurs concede regularly due to their attacking style. Villa’s strong home record supports a win in this matchup",
+          "Odds": "2.24",
+          "Market": "Aston Villa",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0061",
+      "date": "07 May 2026",
+      "league": "EL",
+      "match": "Aston Villa vs Forest",
+      "analysis": "Aston Villa average close to 2 goals per game while Forest concede around 1.7 per match away from home. Most Villa wins clear over 1.5 goals which makes this a strong combo pick",
+      "odds": 2.15,
+      "market": "Aston Villa & Over 1.5",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 62,
+        "fields": {
+          "Date": "07 May 2026",
+          "League": "EL",
+          "Match": "Aston Villa vs Forest",
+          "Analysis": "Aston Villa average close to 2 goals per game while Forest concede around 1.7 per match away from home. Most Villa wins clear over 1.5 goals which makes this a strong combo pick",
+          "Odds": "2.15",
+          "Market": "Aston Villa & Over 1.5",
+          "Results": "Win",
+          "Units": "+1.15"
+        }
+      },
+      "recordedProfit": 1.15
+    },
+    {
+      "id": "legacy-betlog-0062",
+      "date": "09 May 2026",
+      "league": "PL",
+      "match": "Liverpool vs Chelsea",
+      "analysis": "Liverpool average over 2 goals per game at home and create one of the highest shot totals in the league. Chelsea’s inconsistent away form and defensive issues support a Liverpool home win",
+      "odds": 1.88,
+      "market": "Liverpool",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 63,
+        "fields": {
+          "Date": "09 May 2026",
+          "League": "PL",
+          "Match": "Liverpool vs Chelsea",
+          "Analysis": "Liverpool average over 2 goals per game at home and create one of the highest shot totals in the league. Chelsea’s inconsistent away form and defensive issues support a Liverpool home win",
+          "Odds": "1.88",
+          "Market": "Liverpool",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0063",
+      "date": "09 May 2026",
+      "league": "PL",
+      "match": "Sunderland vs Man United",
+      "analysis": "Manchester United average around 1.7 goals per game and have a major quality advantage over Sunderland. Sunderland struggle more against stronger attacking sides which supports a United win",
+      "odds": 1.92,
+      "market": "Man United",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 64,
+        "fields": {
+          "Date": "09 May 2026",
+          "League": "PL",
+          "Match": "Sunderland vs Man United",
+          "Analysis": "Manchester United average around 1.7 goals per game and have a major quality advantage over Sunderland. Sunderland struggle more against stronger attacking sides which supports a United win",
+          "Odds": "1.92",
+          "Market": "Man United",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0064",
+      "date": "09 May 2026",
+      "league": "PL",
+      "match": "Fulham vs Bournemouth",
+      "analysis": "Bournemouth rank higher for shots on target and big chances created in recent matches while Fulham have kept very few clean sheets lately. Bournemouth’s strong counter attacking style makes draw no bet a solid value play",
+      "odds": 1.85,
+      "market": "Bournemouth Draw no Bet",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 65,
+        "fields": {
+          "Date": "09 May 2026",
+          "League": "PL",
+          "Match": "Fulham vs Bournemouth",
+          "Analysis": "Bournemouth rank higher for shots on target and big chances created in recent matches while Fulham have kept very few clean sheets lately. Bournemouth’s strong counter attacking style makes draw no bet a solid value play",
+          "Odds": "1.85",
+          "Market": "Bournemouth Draw no Bet",
+          "Results": "Win",
+          "Units": "+0.85"
+        }
+      },
+      "recordedProfit": 0.85
+    },
+    {
+      "id": "legacy-betlog-0065",
+      "date": "09 May 2026",
+      "league": "PL",
+      "match": "Man City vs Brentford",
+      "analysis": "Manchester City dominate possession and chance creation while Brentford are dangerous on fast breaks. City almost always score and Brentford’s transition threat supports both teams to score",
+      "odds": 1.64,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 66,
+        "fields": {
+          "Date": "09 May 2026",
+          "League": "PL",
+          "Match": "Man City vs Brentford",
+          "Analysis": "Manchester City dominate possession and chance creation while Brentford are dangerous on fast breaks. City almost always score and Brentford’s transition threat supports both teams to score",
+          "Odds": "1.64",
+          "Market": "BTTS Yes",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0066",
+      "date": "10 May 2026",
+      "league": "PL",
+      "match": "Crystal Palace vs Everton",
+      "analysis": "Everton are strong defensively and many of their wins come in low scoring matches. Crystal Palace struggle for attacking consistency which supports an Everton win under 3.5 goals",
+      "odds": 3.2,
+      "market": "Everton & Under 3.5",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 67,
+        "fields": {
+          "Date": "10 May 2026",
+          "League": "PL",
+          "Match": "Crystal Palace vs Everton",
+          "Analysis": "Everton are strong defensively and many of their wins come in low scoring matches. Crystal Palace struggle for attacking consistency which supports an Everton win under 3.5 goals",
+          "Odds": "3.20",
+          "Market": "Everton & Under 3.5",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0067",
+      "date": "10 May 2026",
+      "league": "PL",
+      "match": "Burnley vs Aston Villa",
+      "analysis": "Aston Villa’s stronger attacking quality and control should be enough to beat Burnley while Burnley’s low tempo style supports under 3.5 goals in the match",
+      "odds": 2.45,
+      "market": "Aston Villa & Under 3.5",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 68,
+        "fields": {
+          "Date": "10 May 2026",
+          "League": "PL",
+          "Match": "Burnley vs Aston Villa",
+          "Analysis": "Aston Villa’s stronger attacking quality and control should be enough to beat Burnley while Burnley’s low tempo style supports under 3.5 goals in the match",
+          "Odds": "2.45",
+          "Market": "Aston Villa & Under 3.5",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0068",
+      "date": "10 May 2026",
+      "league": "PL",
+      "match": "Forest vs Newcastle",
+      "analysis": "Nottingham Forest are stronger at home with high intensity and set piece threat while Newcastle are inconsistent away from home despite higher quality. Draw no bet protects in what is likely a tight match",
+      "odds": 2.04,
+      "market": "Forest Draw no Bet",
+      "stake": 1,
+      "result": "Void",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 69,
+        "fields": {
+          "Date": "10 May 2026",
+          "League": "PL",
+          "Match": "Forest vs Newcastle",
+          "Analysis": "Nottingham Forest are stronger at home with high intensity and set piece threat while Newcastle are inconsistent away from home despite higher quality. Draw no bet protects in what is likely a tight match",
+          "Odds": "2.04",
+          "Market": "Forest Draw no Bet",
+          "Results": "Draw",
+          "Units": "+0.00"
+        }
+      },
+      "recordedProfit": 0.0
+    },
+    {
+      "id": "legacy-betlog-0069",
+      "date": "10 May 2026",
+      "league": "PL",
+      "match": "West Ham vs Arsenal",
+      "analysis": "Arsenal consistently create high shot volume and score in most matches while West Ham are strong enough at home to get chances. West Ham’s defensive issues support both teams to score in this fixture",
+      "odds": 1.78,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Lost",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 70,
+        "fields": {
+          "Date": "10 May 2026",
+          "League": "PL",
+          "Match": "West Ham vs Arsenal",
+          "Analysis": "Arsenal consistently create high shot volume and score in most matches while West Ham are strong enough at home to get chances. West Ham’s defensive issues support both teams to score in this fixture",
+          "Odds": "1.78",
+          "Market": "BTTS Yes",
+          "Results": "Loss",
+          "Units": "-1.00"
+        }
+      },
+      "recordedProfit": -1.0
+    },
+    {
+      "id": "legacy-betlog-0070",
+      "date": "11 May 2026 | 21:00",
+      "league": "PL",
+      "match": "Tottenham vs Leeds",
+      "analysis": "Tottenham and Leeds both play aggressive attacking football and are involved in high tempo matches regularly. Spurs create high shot volume while Leeds’ open style supports both teams scoring",
+      "odds": 1.76,
+      "market": "BTTS Yes",
+      "stake": 1,
+      "result": "Won",
+      "legacy": {
+        "source": "csv/betlog.csv",
+        "row": 71,
+        "fields": {
+          "Date": "11 May 2026 | 21:00",
+          "League": "PL",
+          "Match": "Tottenham vs Leeds",
+          "Analysis": "Tottenham and Leeds both play aggressive attacking football and are involved in high tempo matches regularly. Spurs create high shot volume while Leeds’ open style supports both teams scoring",
+          "Odds": "1.76",
+          "Market": "BTTS Yes",
+          "Results": "Win",
+          "Units": "+0.76"
+        }
+      },
+      "recordedProfit": 0.76
+    }
+  ]
+}

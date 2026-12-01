@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://resources.premierleague.com https://media.api-sports.io https://harry.goatcounter.com; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PLBETS | Bet Log</title>
     <link rel="stylesheet" href="style.css">
@@ -38,7 +40,7 @@
     </nav>
 
     <div class="duel-bar">
-        <a href="https://duel.com/r/HarryBarri" target="_blank">Best odds at Duel.com</a> — Higher payouts than traditional bookies
+        <a href="https://duel.com/r/HarryBarri" target="_blank" rel="noopener noreferrer">Best odds at Duel.com</a> — Higher payouts than traditional bookies
     </div>
 
     <div class="container">
@@ -52,7 +54,7 @@
                 <div class="stat-bottom">SINCE</div>
             </div>
             <div class="stat-item">
-                <div class="stat-top" id="stat-total">0</div>
+                <div class="stat-top" id="stat-total" title="Settled bets only; pending bets are excluded">0</div>
                 <div class="stat-bottom">BETS</div>
             </div>
             <div class="stat-item">
@@ -64,12 +66,12 @@
                 <div class="stat-bottom">WIN %</div>
             </div>
             <div class="stat-item">
-                <div class="stat-top" id="stat-units">0.00</div>
+                <div class="stat-top" id="stat-units" title="Net profit in units">0.00</div>
                 <div class="stat-bottom">UNITS</div>
             </div>
             <div class="stat-item">
-                <div class="stat-top" id="stat-roi">0%</div>
-                <div class="stat-bottom">ROI / BET</div>
+                <div class="stat-top" id="stat-roi" title="Net profit divided by total settled stakes">0%</div>
+                <div class="stat-bottom">ROI / STAKE</div>
             </div>
         </div>
 
@@ -100,25 +102,17 @@
 
     <footer>
         <div class="footer-social">
-            <a href="https://www.tiktok.com/@plbetsnow" target="_blank">TikTok</a>
-            <a href="https://www.instagram.com/plbetsnow/?hl=en" target="_blank">Instagram</a>
-            <a href="https://www.youtube.com/@PLBETSNOW" target="_blank">YouTube</a>
+            <a href="https://www.tiktok.com/@plbetsnow" target="_blank" rel="noopener noreferrer">TikTok</a>
+            <a href="https://www.instagram.com/plbetsnow/?hl=en" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.youtube.com/@PLBETSNOW" target="_blank" rel="noopener noreferrer">YouTube</a>
         </div>
         <p>18+ | Gamble responsibly | Not financial advice</p>
         <p>This page contains affiliate links. I may receive commission if you sign up.</p>
     </footer>
 
-    <script src="betlog-stats.js"></script>
-    <script>
-        // Förhindra att interna nav-länkar öppnas i nya flikar
-        document.addEventListener('DOMContentLoaded', function() {
-            document.querySelectorAll('.nav-links a, .logo a').forEach(function(link) {
-                link.removeAttribute('target');
-                link.addEventListener('click', function(e) {
-                    e.stopPropagation();
-                });
-            });
-        });
-    </script>
+    <script src="bets-data.js" defer></script>
+    <script src="betlog-stats.js" defer></script>
+
+    <script src="admin-launcher.js" defer></script>
 </body>
 </html>

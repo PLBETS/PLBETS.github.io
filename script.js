@@ -1,5 +1,4 @@
-const BETS_URL = 'csv/bets.csv';
-const BETLOG_URL = 'csv/betlog.csv';
+const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const teamLogos = {
     'Arsenal': 'https://resources.premierleague.com/premierleague/badges/t3.png',
@@ -100,65 +99,36 @@ function getLogo(teamName) {
 
 function getMatchHTML(match) {
     const teams = match.split(' vs ');
-    if (teams.length !== 2) return `<div class="match">${match}</div>`;
+    if (teams.length !== 2) return `<div class="match">${escapeHTML(match)}</div>`;
 
     const home = teams[0].trim();
     const away = teams[1].trim();
     const homeLogo = getLogo(home);
     const awayLogo = getLogo(away);
 
-    const homeImg = homeLogo ? `<img src="${homeLogo}" class="team-logo" alt="" onerror="this.style.display='none'">` : '';
-    const awayImg = awayLogo ? `<img src="${awayLogo}" class="team-logo" alt="" onerror="this.style.display='none'">` : '';
+    const homeImg = homeLogo ? `<img src="${homeLogo}" class="team-logo" alt="">` : '';
+    const awayImg = awayLogo ? `<img src="${awayLogo}" class="team-logo" alt="">` : '';
 
     return `
         <div class="match">
-            <span class="team-side">${homeImg} ${home}</span>
+            <span class="team-side">${homeImg} ${escapeHTML(home)}</span>
             <span class="vs">vs</span>
-            <span class="team-side">${away} ${awayImg}</span>
+            <span class="team-side">${escapeHTML(away)} ${awayImg}</span>
         </div>
     `;
 }
 
-function parseCSV(text) {
-    const normalizedText = text.replace(/\r\n/g, '\n').replace(/\r/g, '\n');
-    const lines = normalizedText.trim().split('\n').filter(line => line.trim() !== '');
-    const headers = lines[0].split(',').map(h => h.trim().toLowerCase());
-
-    return lines.slice(1).map(line => {
-        const obj = {};
-        let current = '';
-        let inQuotes = false;
-        let colIndex = 0;
-
-        for (let i = 0; i < line.length; i++) {
-            const char = line[i];
-
-            if (char === '"') {
-                inQuotes = !inQuotes;
-            } else if (char === ',' && !inQuotes) {
-                obj[headers[colIndex]] = current.trim();
-                current = '';
-                colIndex++;
-            } else {
-                current += char;
-            }
-        }
-
-        obj[headers[colIndex]] = current.trim();
-        return obj;
-    }).filter(row => row.date && row.date.trim() !== '');
-}
 
 function createUpcomingCard(bet) {
     const oddsDisplay = bet.market ? bet.market + ' @ ' + bet.odds : bet.odds;
 
     return `
         <div class="bet-card pending">
-            <div class="date">${bet.date}</div>
+            <div class="date">${escapeHTML(bet.date)}</div>
             ${getMatchHTML(bet.match)}
-            ${bet.analysis ? `<div class="analysis">${bet.analysis}</div>` : ''}
+            ${bet.analysis ? `<div class="analysis">${escapeHTML(bet.analysis)}</div>` : ''}
             <div class="odds-line">
-                <span class="odds">${oddsDisplay}</span>
+                <span class="odds">${escapeHTML(oddsDisplay)}</span>
                 <a href="https://duel.com/r/HarryBarri" class="duel-link" target="_blank">BET</a>
             </div>
         </div>
@@ -171,12 +141,12 @@ function createHistoryCard(bet) {
 
     return `
         <div class="bet-card ${resultClass}">
-            <div class="date">${bet.date}</div>
+            <div class="date">${escapeHTML(bet.date)}</div>
             ${getMatchHTML(bet.match)}
-            ${bet.analysis ? `<div class="analysis">${bet.analysis}</div>` : ''}
+            ${bet.analysis ? `<div class="analysis">${escapeHTML(bet.analysis)}</div>` : ''}
             <div class="odds-line">
-                <span class="odds">${oddsDisplay}</span>
-                <span class="result ${resultClass}">${bet.results.toUpperCase()} ${bet.units}</span>
+                <span class="odds">${escapeHTML(oddsDisplay)}</span>
+                <span class="result ${resultClass}">${escapeHTML(bet.results.toUpperCase())} ${escapeHTML(bet.units)}</span>
             </div>
         </div>
     `;
@@ -198,54 +168,24 @@ function applyFadeIn(gridId) {
     }
 }
 
-function loadBets() {
-    setLoading('pl-grid');
-    setLoading('cl-grid');
-    setLoading('el-grid');
-    setLoading('log-grid');
-
-    fetch(BETS_URL + '?t=' + Date.now())
-        .then(r => r.text())
-        .then(text => {
-            const bets = parseCSV(text);
-
-            const plGrid = document.getElementById('pl-grid');
-            const clGrid = document.getElementById('cl-grid');
-            const elGrid = document.getElementById('el-grid');
-
-            if (plGrid) {
-                const plBets = bets.filter(b => b.league.toUpperCase() === 'PL');
-                plGrid.innerHTML = plBets.length ? plBets.map(createUpcomingCard).join('') : '<p style="color:#555;text-align:center;padding:40px;">No upcoming PL bets</p>';
-                applyFadeIn('pl-grid');
-            }
-
-            if (clGrid) {
-                const clBets = bets.filter(b => b.league.toUpperCase() === 'CL');
-                clGrid.innerHTML = clBets.length ? clBets.map(createUpcomingCard).join('') : '<p style="color:#555;text-align:center;padding:40px;">No upcoming CL bets</p>';
-                applyFadeIn('cl-grid');
-            }
-
-            if (elGrid) {
-                const elBets = bets.filter(b => b.league.toUpperCase() === 'EL');
-                elGrid.innerHTML = elBets.length ? elBets.map(createUpcomingCard).join('') : '<p style="color:#555;text-align:center;padding:40px;">No upcoming EL bets</p>';
-                applyFadeIn('el-grid');
-            }
-        })
-        .catch(err => console.error('Error loading bets.csv:', err));
-
-    fetch(BETLOG_URL + '?t=' + Date.now())
-        .then(r => r.text())
-        .then(text => {
-            const bets = parseCSV(text);
-            const logGrid = document.getElementById('log-grid');
-
-            if (logGrid) {
-                const sorted = bets.sort((a, b) => new Date(b.date) - new Date(a.date));
-                logGrid.innerHTML = sorted.length ? sorted.map(createHistoryCard).join('') : '<p style="color:#555;text-align:center;padding:40px;">No bets logged yet</p>';
-                applyFadeIn('log-grid');
-            }
-        })
-        .catch(err => console.error('Error loading betlog.csv:', err));
+function renderPublicBets(doc) {
+    const bets = doc.bets.map(PLBetsData.publicBet);
+    for (const league of ['PL', 'CL', 'EL']) {
+        const id = league.toLowerCase() + '-grid';
+        const grid = document.getElementById(id);
+        if (!grid) continue;
+        const upcoming = bets.filter(b => b.result === 'Pending' && b.league === league)
+            .sort((a,b) => PLBetsData.dateKey(a.date) - PLBetsData.dateKey(b.date));
+        grid.innerHTML = upcoming.length ? upcoming.map(createUpcomingCard).join('') :
+            '<p style="color:#555;text-align:center;padding:40px;">No upcoming ' + league + ' bets</p>';
+        applyFadeIn(id);
+    }
 }
-
-loadBets();
+window.addEventListener('plbets:data', e => renderPublicBets(e.detail));
+for (const id of ['pl-grid','cl-grid','el-grid']) setLoading(id);
+PLBetsData.load().catch(() => {
+    for (const id of ['pl-grid','cl-grid','el-grid']) {
+        const grid = document.getElementById(id);
+        if (grid) grid.textContent = 'Could not load bets. Please refresh to try again.';
+    }
+});

@@ -1,3 +1,5 @@
+> Website administration: see [ADMIN_SETUP.md](ADMIN_SETUP.md) for installation, token permissions, publishing, data rules and tests. Live bets are now stored in `data/bets.json`; the CSVs are historical archives.
+
 # PLBETS – Betting Tips & Odds
 
 Fotbollsbets med fokus på Premier League, Champions League och Europa League. 

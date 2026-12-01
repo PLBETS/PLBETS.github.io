@@ -1,0 +1,37 @@
+#plbets-admin { color:#eee; background:#0c0c0c; border:1px solid #444; border-radius:8px; width:min(1120px,94vw); max-height:92vh; padding:24px; margin:auto; overflow:auto; font:16px/1.5 Arial,sans-serif; }
+#plbets-admin::backdrop { background:rgba(0,0,0,.8); }
+#plbets-admin * { box-sizing:border-box; }
+#plbets-admin [hidden] { display:none !important; }
+#plbets-admin fieldset { border:0; margin:0; padding:0; min-width:0; }
+#plbets-admin legend { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+#plbets-admin h2 { margin:0; font-size:1.35rem; letter-spacing:1px; }
+#plbets-admin h3 { margin:0 0 12px; font-size:1.15rem; }
+#plbets-admin p { margin:10px 0; }
+#plbets-admin .admin-header { display:flex; justify-content:space-between; align-items:start; gap:16px; }
+#plbets-admin .admin-header p, #plbets-admin small, #plbets-admin .admin-help { color:#aaa; }
+#plbets-admin small { display:block; font-size:.875rem; }
+#plbets-admin label { display:block; margin:12px 0 4px; font-size:.95rem; }
+#plbets-admin input, #plbets-admin textarea, #plbets-admin select { display:block; width:100%; min-height:42px; border:1px solid #444; background:#151515; color:#fff; border-radius:4px; padding:10px; font:inherit; }
+#plbets-admin select { appearance:auto; }
+#plbets-admin textarea { resize:vertical; }
+#plbets-admin button { padding:9px 14px; min-height:42px; border:1px solid #555; background:#222; color:#fff; border-radius:4px; cursor:pointer; font:inherit; }
+#plbets-admin button:hover { border-color:#ff4757; }
+#plbets-admin :focus-visible { outline:2px solid #ff7782; outline-offset:3px; }
+#plbets-admin .admin-primary { background:#c92d3e; border-color:#c92d3e; }
+#plbets-admin .admin-danger { color:#ff8792; }
+#plbets-admin :disabled { opacity:.55; cursor:wait; }
+#plbets-admin .admin-actions { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+#plbets-admin .admin-columns { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:20px; }
+#plbets-admin .admin-list { max-height:640px; overflow-y:auto; margin-top:12px; }
+#plbets-admin .admin-bet { display:block; width:100%; text-align:left; margin-bottom:8px; overflow-wrap:anywhere; }
+#plbets-admin .admin-bet.selected { border-color:#ff4757; background:#2b1518; }
+#plbets-admin .admin-bet span { display:block; color:#bbb; font-size:.875rem; margin-top:4px; }
+#plbets-admin .admin-message { padding:10px 12px; background:#15231b; border:1px solid #385543; overflow-wrap:anywhere; }
+#plbets-admin .admin-message.error { background:#321719; border-color:#9c4a51; }
+#plbets-admin .admin-pair { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+#plbets-admin #admin-legacy { background:#211e13; padding:8px 12px; margin-top:12px; font-size:.875rem; }
+#plbets-admin .admin-check { display:flex; align-items:start; gap:10px; }
+#plbets-admin .admin-check input { width:20px; min-height:20px; flex-shrink:0; }
+#plbets-admin #admin-connect-form button { margin-top:12px; }
+#plbets-admin a { color:#ff8792; }
+@media (max-width:720px) { #plbets-admin { padding:16px; } #plbets-admin .admin-columns { grid-template-columns:1fr; } #plbets-admin .admin-list { max-height:250px; } #plbets-admin .admin-header { flex-direction:column; } }
