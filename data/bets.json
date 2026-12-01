@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": null,
+  "updatedAt": "2026-12-01T19:41:07.412Z",
   "bets": [
     {
       "id": "legacy-betlog-0001",
@@ -26,7 +26,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0002",
@@ -104,7 +104,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0005",
@@ -156,7 +156,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0007",
@@ -216,7 +216,7 @@
       "league": "PL",
       "match": "Liverpool vs Tottenham",
       "analysis": "",
-      "odds": 2.0,
+      "odds": 2,
       "market": "BTTS Yes",
       "stake": 1,
       "result": "Won",
@@ -234,7 +234,7 @@
           "Units": "+2.00"
         }
       },
-      "recordedProfit": 2.0
+      "recordedProfit": 2
     },
     {
       "id": "legacy-betlog-0010",
@@ -312,7 +312,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0013",
@@ -390,7 +390,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0016",
@@ -416,7 +416,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0017",
@@ -468,7 +468,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0019",
@@ -736,7 +736,7 @@
       "league": "PL",
       "match": "Liverpool vs Fulham",
       "analysis": "",
-      "odds": 5.0,
+      "odds": 5,
       "market": "Fulham 1x2",
       "stake": 1,
       "result": "Lost",
@@ -754,7 +754,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0030",
@@ -780,7 +780,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0031",
@@ -806,7 +806,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0032",
@@ -832,7 +832,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0033",
@@ -884,7 +884,7 @@
           "Units": "-1"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0035",
@@ -936,7 +936,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0037",
@@ -1014,7 +1014,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0040",
@@ -1040,7 +1040,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0041",
@@ -1066,7 +1066,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0042",
@@ -1118,7 +1118,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0044",
@@ -1144,7 +1144,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0045",
@@ -1196,7 +1196,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0047",
@@ -1300,7 +1300,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0051",
@@ -1378,7 +1378,7 @@
           "Units": "+0.00"
         }
       },
-      "recordedProfit": 0.0
+      "recordedProfit": 0
     },
     {
       "id": "legacy-betlog-0054",
@@ -1404,7 +1404,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0055",
@@ -1456,7 +1456,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0057",
@@ -1534,7 +1534,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0060",
@@ -1560,7 +1560,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0061",
@@ -1612,7 +1612,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0063",
@@ -1638,7 +1638,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0064",
@@ -1690,7 +1690,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0066",
@@ -1716,7 +1716,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0067",
@@ -1742,7 +1742,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0068",
@@ -1768,7 +1768,7 @@
           "Units": "+0.00"
         }
       },
-      "recordedProfit": 0.0
+      "recordedProfit": 0
     },
     {
       "id": "legacy-betlog-0069",
@@ -1794,7 +1794,7 @@
           "Units": "-1.00"
         }
       },
-      "recordedProfit": -1.0
+      "recordedProfit": -1
     },
     {
       "id": "legacy-betlog-0070",
@@ -1821,6 +1821,17 @@
         }
       },
       "recordedProfit": 0.76
+    },
+    {
+      "id": "db4cbf00-8d0f-45ba-a5e4-d9793847d8da",
+      "date": "2026-12-01 21:00",
+      "league": "PL",
+      "match": "Coventry vs Ipswitch",
+      "market": "Under 2.5",
+      "analysis": "Both teams been good at conceding goals, but neither has been good at scoring. Odds overvalued.",
+      "result": "Pending",
+      "odds": 2.1,
+      "stake": 1
     }
   ]
 }
