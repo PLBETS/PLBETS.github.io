@@ -1,3 +1,4 @@
+import {savedToken, rememberToken, forgetToken} from './token-storage.js';
 import {GitHubStorage, repository} from './github-storage.js';
 const D = globalThis.PLBetsData;
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -27,9 +28,16 @@ function endSession() {
     $('admin-list').replaceChildren();
     $('admin-form').reset();
 }
+function disconnect() {
+    if (busy) return;
+    if (changed() && !confirm('Discard unpublished changes and forget this device’s saved token?')) return;
+    const removed = forgetToken();
+    endSession();
+    message(removed ? 'Disconnected. The saved token was removed from this browser.' : 'Disconnected. Browser storage could not be cleared; clear site data in your browser settings.', !removed);
+}
 function close() {
     if (busy) return;
-    if (changed() && !confirm('Discard unpublished changes and disconnect?')) return;
+    if (changed() && !confirm('Discard unpublished changes and close the panel?')) return;
     endSession();
     dialog.close();
     opener?.focus();
@@ -39,18 +47,19 @@ function makeDialog() {
     dialog = document.createElement('dialog');
     dialog.id = 'plbets-admin'; dialog.setAttribute('aria-labelledby','admin-title');
     dialog.innerHTML = `
-        <header class="admin-header"><div><h2 id="admin-title">PLBETS ADMIN</h2><p>Manage bets and publish to GitHub</p></div><button id="admin-close" type="button">Close & disconnect</button></header>
+        <header class="admin-header"><div><h2 id="admin-title">PLBETS ADMIN</h2><p>Manage bets and publish to GitHub</p></div><button id="admin-close" type="button">Close</button></header>
         <p id="admin-message" class="admin-message" role="status" aria-live="polite"></p>
         <fieldset id="admin-auth"><legend>Connect to GitHub</legend>
             <p>Repository: <strong>${repository.name}</strong> · Branch: <strong>${repository.branch}</strong></p>
-            <p>Use a fine-grained token with access to this repository and <strong>Contents: Read and write</strong>. It is kept in memory only and cleared when you close this panel or leave the page.</p>
+            <p>Use a fine-grained token with access to this repository and <strong>Contents: Read and write</strong>. Remembering this device saves the token in this browser. Use Disconnect & forget device to remove it. Only enable this on your own device.</p>
             <form id="admin-connect-form" autocomplete="off"><label for="admin-token">Fine-grained GitHub token</label>
                 <input id="admin-token" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" required placeholder="github_pat_…">
-                <button type="submit">Connect</button></form>
+                <label class="admin-check"><input id="admin-remember" type="checkbox" checked> Remember this device</label><button type="submit">Connect</button></form>
+            <button id="admin-forget" type="button">Forget saved token</button>
             <p><a href="ADMIN_SETUP.md" target="_blank" rel="noopener noreferrer">Setup and token instructions</a></p>
         </fieldset>
         <fieldset id="admin-work" hidden><legend>Bet editor</legend>
-            <div class="admin-actions"><button id="admin-new" type="button">New bet</button><button id="admin-publish" type="button" class="admin-primary">Save & Publish</button><button id="admin-reload" type="button">Reload from GitHub</button><button id="admin-export" type="button">Export draft</button></div>
+            <div class="admin-actions"><button id="admin-disconnect" type="button">Disconnect & forget device</button><button id="admin-new" type="button">New bet</button><button id="admin-publish" type="button" class="admin-primary">Save & Publish</button><button id="admin-reload" type="button">Reload from GitHub</button><button id="admin-export" type="button">Export draft</button></div>
             <p id="admin-summary"></p>
             <p class="admin-help">Changes stay in this panel until Save & Publish. GitHub Pages may take a few minutes to update for other visitors.</p>
             <div class="admin-columns">
@@ -73,6 +82,8 @@ function makeDialog() {
         </fieldset>`;
     document.body.append(dialog);
     $('admin-close').addEventListener('click', close);
+    $('admin-forget').addEventListener('click', disconnect);
+    $('admin-disconnect').addEventListener('click', disconnect);
     dialog.addEventListener('cancel', event => { event.preventDefault(); close(); });
     $('admin-connect-form').addEventListener('submit', connect);
     $('admin-form').addEventListener('submit', event => { event.preventDefault(); applyForm(); });
@@ -117,13 +128,21 @@ export function openAdmin() {
     const controlled = !!navigator.serviceWorker?.controller;
     $('admin-token').disabled = controlled;
     if (controlled) message('An old service worker still controls this page. Close this panel and reload before entering a token. If it persists, clear site data for plbets.github.io, then reload.',true);
-    else { message('Connect to load the latest bets directly from GitHub.'); $('admin-token').focus(); }
+    else {
+        const token = savedToken();
+        if (token) {
+            $('admin-token').value = token;
+            connect({preventDefault() {}});
+        } else { message('Connect to load the latest bets directly from GitHub.'); $('admin-token').focus(); }
+    }
 }
 async function connect(event) {
     event.preventDefault();
     if (busy || navigator.serviceWorker?.controller) return;
     let candidate;
-    try { candidate = new GitHubStorage($('admin-token').value.trim()); }
+    let token = $('admin-token').value.trim();
+    const remember = $('admin-remember').checked;
+    try { candidate = new GitHubStorage(token); }
     catch (error) { message(error.message,true); return; }
     finally { $('admin-token').value = ''; }
     const startedSession = session; connectingClient = candidate;
@@ -135,9 +154,12 @@ async function connect(event) {
         client?.dispose(); client = candidate; draft = structuredClone(result.doc); sha = result.sha;
         dirty = false; retryDoc = null;
         $('admin-auth').hidden = true; $('admin-work').hidden = false; $('admin-search').value = '';
-        fillForm(null); renderList(); summary(); message('Connected. Changes will be committed to main when you Save & Publish.');
-    } catch (error) { candidate.dispose(); if (startedSession === session) message(error.message,true); }
-    finally { if (startedSession === session) { connectingClient = null; setBusy(false); } }
+        fillForm(null); renderList(); summary();
+        const stored = remember ? rememberToken(token) : forgetToken();
+        token = '';
+        message(!stored ? 'Connected, but browser storage is unavailable. You may need to enter the token again. Clear site data if an older token needs removing.' : remember ? 'Connected. This browser will remember your token until you disconnect, clear site data, or the token expires.' : 'Connected for this session only.');
+    } catch (error) { candidate.dispose(); if (error.status === 401) forgetToken(); if (startedSession === session) message(error.message,true); }
+    finally { token = ''; if (startedSession === session) { connectingClient = null; setBusy(false); } }
 }
 function fillForm(bet) {
     selected = bet?.id || null;

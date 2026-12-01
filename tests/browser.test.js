@@ -1,3 +1,6 @@
+// Isolate saved credentials from this browser's real storage.
+const fakeStorage = new Map();
+Object.defineProperty(window,'localStorage',{configurable:true,value:{getItem:key=>fakeStorage.get(key)??null,setItem:(key,value)=>fakeStorage.set(key,String(value)),removeItem:key=>fakeStorage.delete(key)}});
 // Run only on tests/browser.html. API calls are intercepted and never leave the browser.
 const originalFetch = window.fetch.bind(window);
 const historical = await (await originalFetch('data/bets.json')).json();
@@ -103,12 +106,16 @@ $('run-tests').addEventListener('click',async()=>{
         click('admin-close');
         document.dispatchEvent(new KeyboardEvent('keydown',{ctrlKey:true,shiftKey:true,code:'KeyB',bubbles:true,cancelable:true}));
         await until(()=>$('plbets-admin').open);
-        assert(!$('admin-auth').hidden && $('admin-work').hidden && $('admin-token').value==='','Session retained after close');
+        await until(()=>!$('admin-work').hidden && !$('admin-work').disabled);
+        assert($('admin-token').value==='','Restored token leaked into the password field');
+        pass('Closing and reopening restores the remembered token automatically');
+        click('admin-disconnect');
+        assert(!$('admin-auth').hidden && $('admin-work').hidden && fakeStorage.size===0,'Disconnect failed to forget saved token');
         mode='unauthorized'; set('admin-token',fakeToken); submit('admin-connect-form'); await until(()=>!$('admin-auth').disabled);
         assert($('admin-message').textContent.includes('rejected the token'),'Token auth error');
         click('admin-close');
         pass('Disconnect clears session and a new connection handles invalid tokens');
-        $('test-results').textContent=lines.join('\n')+'\nALL 12 BROWSER CHECKS PASSED';
+        $('test-results').textContent=lines.join('\n')+'\nALL 13 BROWSER CHECKS PASSED';
         $('run-tests').disabled=true;
     } catch (error) { $('test-results').textContent=lines.join('\n')+'\nFAIL '+error.message; console.error(error); }
 });

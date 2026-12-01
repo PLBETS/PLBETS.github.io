@@ -1,5 +1,7 @@
 # PLBETS admin setup
 
+Updated: Coventry and Hull badges, and optional device-local remembered tokens. For this incremental update, follow UPDATE_INSTALL.txt; do not upload any older data/bets.json.
+
 ## Install this upgrade once
 
 This package was built against `PLBETS/PLBETS.github.io`, branch `main`, commit `938c763a9ff0183f4b8c4e82343161e89e030953`. Its original files were checked against the live repository. All 70 historical bets are included.
@@ -27,7 +29,7 @@ Do this in GitHub yourself. **Do not paste your token into chat, a file, an issu
 7. Under **Permissions**, add the repository permission **Contents**, with access **Read and write**. GitHub includes **Metadata: Read-only** automatically. Leave all other repository, organization and account permissions unselected. **Pages, Administration, Actions and Workflows permissions are not required** for this editor, which only updates `data/bets.json`.
 8. Click **Generate token**, complete GitHub's verification if prompted, and copy it. It begins with `github_pat_`. If an organization requires approval, it must approve the token before writes work.
 9. Open **your deployed HTTPS site**, press **Ctrl + Shift + B**, and paste the token into the panel's password field. Click **Connect**. Do not enter it into a downloaded test page or a third-party copy of the site.
-10. Use **Close & disconnect** when finished. Closing the panel, reloading or navigating away clears the in-memory session. The site does not store it in cookies, localStorage, sessionStorage, IndexedDB, URLs, source files, JSON exports or commits. Browser extensions/password managers and your clipboard are outside the site's control; do not save the token there if you want no persistent copy.
+10. **Remember this device** is enabled by default. After a successful connection the token is saved in this browser’s localStorage. **Close**, refreshes, navigation and restarting the browser keep that saved token; opening the admin panel reconnects automatically. **Disconnect & forget device** (or **Forget saved token** on the connection screen) removes the saved token. Uncheck Remember this device before connecting to use memory only. Browser storage restrictions or clearing site data can remove it. Enter it once on each device; it is not synced between devices. The token must still be valid and unrevoked. Same-origin scripts or someone with access to your browser profile could read a saved token, so use remembering only on your own device. The token is never included in site source, GitHub commits or JSON exports.
 
 You can revoke or replace it at https://github.com/settings/personal-access-tokens. An expired token only affects admin publishing; everyone can still read the public site.
 

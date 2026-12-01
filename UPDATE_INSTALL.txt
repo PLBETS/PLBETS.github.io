@@ -1,0 +1,21 @@
+PLBETS: Coventry/Hull badges + remembered token
+
+1. Extract PLBets_Badges_Remember_Update.zip.
+2. In your GitHub repository on main, use Add file > Upload files.
+3. Upload all extracted files and folders to the repository root beside index.html.
+4. Commit directly to main. Wait for the Pages deployment to finish.
+5. Open PLBets and press Ctrl+F5, then Ctrl+Shift+B.
+6. Enter your GitHub token once and leave Remember this device checked, then Connect.
+7. Close, refresh or restart your browser: opening admin will reconnect automatically.
+8. Disconnect & forget device removes the saved token. Clear site data also removes it.
+
+This update contains NO data/bets.json or CSVs: your existing and newly added bets stay intact.
+Use Coventry / Coventry City and Hull / Hull City, with spaces around " vs ".
+Each device/browser needs its own initial token entry. Remembering lasts until you forget it,
+clear browser data, storage is evicted, or the token expires/is revoked. A saved token is stored
+in this browser's localStorage, so only use Remember this device on a device you control.
+Close does not publish unsaved drafts. Save & Publish is still required to publish bet changes.
+
+Validated: 19 automated checks and 13 simulated browser workflow checks passed.
+Badges were downloaded and visually verified. No real token was used for testing.
+GitHub access in this chat is read-only, so this ZIP still needs uploading.

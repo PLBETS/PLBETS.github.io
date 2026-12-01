@@ -1,6 +1,10 @@
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const teamLogos = {
+    'Coventry': 'assets/badges/coventry.png',
+    'Coventry City': 'assets/badges/coventry.png',
+    'Hull': 'assets/badges/hull.png',
+    'Hull City': 'assets/badges/hull.png',
     'Arsenal': 'https://resources.premierleague.com/premierleague/badges/t3.png',
     'Aston Villa': 'https://resources.premierleague.com/premierleague/badges/t7.png',
     'Bournemouth': 'https://resources.premierleague.com/premierleague/badges/t91.png',

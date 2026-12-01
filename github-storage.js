@@ -35,7 +35,9 @@ export class GitHubStorage {
                 422:'GitHub rejected the update. Check that main allows direct commits and Contents: Read and write is enabled.',
                 429:'GitHub rate limit reached. Wait before trying again.'
             };
-            throw new Error(messages[response.status] || 'GitHub request failed (HTTP '+response.status+'). Your draft is intact.');
+            const error = new Error(messages[response.status] || 'GitHub request failed (HTTP '+response.status+'). Your draft is intact.');
+            error.status = response.status;
+            throw error;
         }
         return response.json();
     }
