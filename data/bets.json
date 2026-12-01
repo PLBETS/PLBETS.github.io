@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T19:41:07.412Z",
+  "updatedAt": "2026-12-01T19:42:29.806Z",
   "bets": [
     {
       "id": "legacy-betlog-0001",
@@ -1826,7 +1826,7 @@
       "id": "db4cbf00-8d0f-45ba-a5e4-d9793847d8da",
       "date": "2026-12-01 21:00",
       "league": "PL",
-      "match": "Coventry vs Ipswitch",
+      "match": "Coventry vs Ipswich",
       "market": "Under 2.5",
       "analysis": "Both teams been good at conceding goals, but neither has been good at scoring. Odds overvalued.",
       "result": "Pending",
