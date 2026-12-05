@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T14:37:08.063Z",
+  "updatedAt": "2026-12-05T14:39:28.642Z",
   "bets": [
     {
       "id": "legacy-betlog-0001",
@@ -1886,6 +1886,17 @@
       "analysis": "",
       "result": "Pending",
       "odds": 1.95,
+      "stake": 1
+    },
+    {
+      "id": "6ba8a15d-ffa5-4f91-895a-f75c8e3ccfc0",
+      "date": "2026-12-05 18:30",
+      "league": "PL",
+      "match": "Forest vs Brighton",
+      "market": "Forest",
+      "analysis": "",
+      "result": "Pending",
+      "odds": 3.42,
       "stake": 1
     }
   ]
