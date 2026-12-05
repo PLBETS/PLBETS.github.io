@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T12:51:06.171Z",
+  "updatedAt": "2026-12-05T14:16:11.807Z",
   "bets": [
     {
       "id": "legacy-betlog-0001",
@@ -1851,7 +1851,7 @@
       "match": "Chelsea vs Liverpool",
       "market": "Chelsea",
       "analysis": "",
-      "result": "Pending",
+      "result": "Won",
       "odds": 3.4,
       "stake": 1
     },
@@ -1862,7 +1862,7 @@
       "match": "Chelsea vs Liverpool",
       "market": "BTTS Yes",
       "analysis": "",
-      "result": "Pending",
+      "result": "Lost",
       "odds": 1.47,
       "stake": 1
     }
