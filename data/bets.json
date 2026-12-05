@@ -231,7 +231,7 @@
           "Odds": "2.00",
           "Market": "BTTS Yes",
           "Results": "Win",
-          "Units": "+2.00"
+          "Units": "+1.00"
         }
       },
       "recordedProfit": 2
@@ -546,7 +546,7 @@
           "Units": "+3.35"
         }
       },
-      "recordedProfit": 3.35
+      "recordedProfit": 2.35
     },
     {
       "id": "legacy-betlog-0022",
@@ -702,7 +702,7 @@
           "Units": "+1.78"
         }
       },
-      "recordedProfit": 1.78
+      "recordedProfit": 0.78
     },
     {
       "id": "legacy-betlog-0028",
@@ -1326,7 +1326,7 @@
           "Units": "+2.48"
         }
       },
-      "recordedProfit": 2.48
+      "recordedProfit": 1.48
     },
     {
       "id": "legacy-betlog-0052",
@@ -1430,7 +1430,7 @@
           "Units": "+2.20"
         }
       },
-      "recordedProfit": 2.2
+      "recordedProfit": 1.2
     },
     {
       "id": "legacy-betlog-0056",
