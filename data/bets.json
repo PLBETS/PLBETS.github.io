@@ -234,7 +234,7 @@
           "Units": "+1.00"
         }
       },
-      "recordedProfit": 2
+      "recordedProfit": 1
     },
     {
       "id": "legacy-betlog-0010",
@@ -543,7 +543,7 @@
           "Odds": "3.35",
           "Market": "Everton 1x2",
           "Results": "Win",
-          "Units": "+3.35"
+          "Units": "+2.35"
         }
       },
       "recordedProfit": 2.35
@@ -699,7 +699,7 @@
           "Odds": "1.78",
           "Market": "Arsenal 1x2",
           "Results": "Win",
-          "Units": "+1.78"
+          "Units": "+0.78"
         }
       },
       "recordedProfit": 0.78
@@ -1323,7 +1323,7 @@
           "Odds": "2.48",
           "Market": "Braga",
           "Results": "Win",
-          "Units": "+2.48"
+          "Units": "+1.48"
         }
       },
       "recordedProfit": 1.48
@@ -1427,7 +1427,7 @@
           "Odds": "2.20",
           "Market": "Arsenal & under 3.5",
           "Results": "Win",
-          "Units": "+2.20"
+          "Units": "+1.20"
         }
       },
       "recordedProfit": 1.2
