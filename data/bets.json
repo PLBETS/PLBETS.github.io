@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T19:22:46.166Z",
+  "updatedAt": "2026-12-05T12:51:06.171Z",
   "bets": [
     {
       "id": "legacy-betlog-0001",
@@ -1840,8 +1840,30 @@
       "match": "Chelsea vs Crystal Palace",
       "market": "Crystal Palace & BTTS Yes",
       "analysis": "Closer game than odds suggest.",
-      "result": "Pending",
+      "result": "Lost",
       "odds": 7.75,
+      "stake": 1
+    },
+    {
+      "id": "47acf07f-03a6-473c-bb13-883c86b4e423",
+      "date": "2026-12-05 13:30",
+      "league": "PL",
+      "match": "Chelsea vs Liverpool",
+      "market": "Chelsea",
+      "analysis": "",
+      "result": "Pending",
+      "odds": 3.4,
+      "stake": 1
+    },
+    {
+      "id": "fce4ea81-221e-4cce-995d-352c9c934259",
+      "date": "2026-12-05 13:30",
+      "league": "PL",
+      "match": "Chelsea vs Liverpool",
+      "market": "BTTS Yes",
+      "analysis": "",
+      "result": "Pending",
+      "odds": 1.47,
       "stake": 1
     }
   ]
