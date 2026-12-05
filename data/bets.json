@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T14:40:42.727Z",
+  "updatedAt": "2026-12-05T14:41:28.786Z",
   "bets": [
     {
       "id": "legacy-betlog-0001",
@@ -1870,7 +1870,7 @@
       "id": "5d6535a5-7faf-4b55-b69c-6c7f60129a6e",
       "date": "2026-12-05 16:00",
       "league": "PL",
-      "match": "Man United vs Conventry",
+      "match": "Man United vs Coventry",
       "market": "Coventry Draw no bet",
       "analysis": "Man United struggling recently being in 19th place and will have a hard time winning this game.",
       "result": "Pending",
