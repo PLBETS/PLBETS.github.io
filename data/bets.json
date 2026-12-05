@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T14:16:11.807Z",
+  "updatedAt": "2026-12-05T14:37:08.063Z",
   "bets": [
     {
       "id": "legacy-betlog-0001",
@@ -1864,6 +1864,28 @@
       "analysis": "",
       "result": "Lost",
       "odds": 1.47,
+      "stake": 1
+    },
+    {
+      "id": "5d6535a5-7faf-4b55-b69c-6c7f60129a6e",
+      "date": "2026-12-05 16:00",
+      "league": "PL",
+      "match": "Man United vs Conventry",
+      "market": "Coventry Draw no bet",
+      "analysis": "Man United struggling recently being in 19th place and will have a hard time winning this game.",
+      "result": "Pending",
+      "odds": 4,
+      "stake": 1
+    },
+    {
+      "id": "6454aa65-01e8-4489-a581-d4d0e8627482",
+      "date": "2026-12-05 16:00",
+      "league": "PL",
+      "match": "Leeds vs Ipswich",
+      "market": "BTTS Yes",
+      "analysis": "",
+      "result": "Pending",
+      "odds": 1.95,
       "stake": 1
     }
   ]
