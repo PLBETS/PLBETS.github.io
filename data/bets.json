@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T14:39:28.642Z",
+  "updatedAt": "2026-12-05T14:40:42.727Z",
   "bets": [
     {
       "id": "legacy-betlog-0001",
@@ -1898,6 +1898,17 @@
       "result": "Pending",
       "odds": 3.42,
       "stake": 1
+    },
+    {
+      "id": "5d65f2e8-78b6-4430-a765-5485b0465983",
+      "date": "2026-12-05 21:00",
+      "league": "PL",
+      "match": "Brentford vs Man City",
+      "market": "Brentford & BTTS Yes",
+      "analysis": "",
+      "result": "Pending",
+      "odds": 5,
+      "stake": 1.4
     }
   ]
 }
