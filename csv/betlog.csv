@@ -7,7 +7,7 @@ Date,League,Match,Analysis,Odds,Market,Results,Units
 2026-03-14,PL,Sunderland vs Brighton,,1.45,Sunderland Over 0.5,Loss,-1.00
 2026-03-14,PL,West Ham vs Man City,,1.57,BTTS Yes,Win,+0.57
 2026-03-15,PL,Man United vs Aston Villa,,1.69,BTTS Yes,Win,+0.69
-2026-03-15,PL,Liverpool vs Tottenham,,2.00,BTTS Yes,Win,+2.00
+2026-03-15,PL,Liverpool vs Tottenham,,2.00,BTTS Yes,Win,+1.00
 2026-03-16,PL,Brentford vs Wolves,,1.60,Wolves Over 0.5,Win,+0.60
 2026-03-17,CL,Arsenal vs Leverkusen,,1.30,Arsenal 1x2,Win,+0.30
 2026-03-17,CL,Chelsea vs PSG,,2.12,Chelsea 1x2,Loss,-1.00
@@ -19,13 +19,13 @@ Date,League,Match,Analysis,Odds,Market,Results,Units
 2026-03-19,EL,Lyon vs Celta Vigo,,1.90,BTTS Yes,Loss,-1.00
 2026-03-19,EL,Aston Villa vs LOSC Lille,,1.69,Aston Villa 1x2,Win,+0.69
 2026-03-20,PL,Bournemouth vs Man United,,2.22,Man United 1x2,Win,+1.22
-2026-03-21,PL,Everton vs Chelsea,,3.35,Everton 1x2,Win,+3.35
+2026-03-21,PL,Everton vs Chelsea,,3.35,Everton 1x2,Win,+2.35
 2026-03-22,PL,Aston Villa vs West Ham,,1.72,BTTS Yes,Win,+0.72
 2026-03-22,PL,Aston Villa vs West Ham,,1.97,Aston Villa 1x2,Win,+0.97
 2026-03-22,PL,Tottenham vs Forest,,3.10,Forest 1x2,Win,+2.10
 2026-03-22,PL,Newcastle vs Sunderland,,1.88,BTTS Yes,Win,+0.88
 2026-04-07,CL,Real Madrid vs Bayern Munich,,2.42,Bayern Munich 1x2,Win,+1.42
-2026-04-07,CL,Sporting vs Arsenal,,1.78,Arsenal 1x2,Win,+1.78
+2026-04-07,CL,Sporting vs Arsenal,,1.78,Arsenal 1x2,Win,+0.78
 2026-04-12,PL,Sunderland vs Tottenham,,2.72,Sunderland 1x2,Win,+1.72
 2026-04-11,PL,Liverpool vs Fulham,,5.00,Fulham 1x2,Loss,-1.00
 2026-04-18,PL,Leeds vs Wolves,Leeds favor in form and wolves have scored 6 in the last 8 games.,1.94,BTTS Yes,Loss,-1.00
@@ -49,11 +49,11 @@ Date,League,Match,Analysis,Odds,Market,Results,Units
 28 Apr 2026,CL,PSG vs Bayern Munich,Bayern average well over 2 goals per game and consistantly create hight quality chances even against top opposition,1.99,Bayern Munich Over 1.5,Win,+0.99
 29 Apr 2026,CL,Atletico Madrid vs Arsenal,Atlético Madrid vs Arsenal both teams to score is backed as Arsenal are one of the highest scoring sides this season while Atlético have been strong at home and consistently find the net making goals at both ends likely,1.93,BTTS Yes,Win,+0.93
 30 Apr 2026,EL,Forest vs Aston Villa,Aston Villa average close to 2 goals per game while Forest concede around 1.7 per match. Villa have a strong record against bottom half teams and Forest have a low clean sheet rate which supports an away win,2.10,Aston Villa Draw no bet,Loss,-1.00
-30 Apr 2026,EL,SC Braga vs Freiburg,SC Braga are strong at home averaging over 2 goals per game and creating high chance volume. Freiburg struggle more away from home scoring closer to 1 goal per game which supports a Braga home win,2.48,Braga,Win,+2.48
+30 Apr 2026,EL,SC Braga vs Freiburg,SC Braga are strong at home averaging over 2 goals per game and creating high chance volume. Freiburg struggle more away from home scoring closer to 1 goal per game which supports a Braga home win,2.48,Braga,Win,+1.48
 02 May 2026,PL,Brentford vs West Ham,Brentford’s strong home form combined with their dominant head-to-head record against West Ham makes this a solid pick. West Ham’s poor defensive record away from home further supports a Brentford win despite slightly mixed recent form,2.08,Brentford,Win,+1.08
 02 May 2026,PL,Wolves vs Sunderland,Sunderland’s solid defensive setup and ability to grind out results make draw no bet a smart value play. With Wolves struggling for consistency. This gives protection while still backing Sunderland to edge it,1.71,Sunderland Draw no bet,Draw,+0.00
 02 May 2026,PL,Newcastle vs Brighton,Brighton’s attacking quality and ability to hurt top teams makes them a dangerous underdog here. If they’re clinical they have what it takes to beat Newcastle despite the tough away fixture,2.72,Brighton,Loss,-1.00
-02 May 2026,PL,Arsenal vs Fulham,Arsenal’s control and defensive strength should see them win without the game becoming high scoring. Fulham’s cautious approach against top sides supports a lower scoring Arsenal victory,2.20,Arsenal & under 3.5,Win,+2.20
+02 May 2026,PL,Arsenal vs Fulham,Arsenal’s control and defensive strength should see them win without the game becoming high scoring. Fulham’s cautious approach against top sides supports a lower scoring Arsenal victory,2.20,Arsenal & under 3.5,Win,+1.20
 03 May 2026,PL,Bournemouth vs Crystal Palace,Both teams average around 1.5 goals per game and concede at similar rates. Bournemouth and Palace both have low clean sheet percentages which supports BTTS in this matchup,1.72,BTTS Yes,Loss,-1.00
 03 May 2026,PL,Man United vs Liverpool,Both teams average over 1.5 goals per game and consistently score in big matches. Liverpool’s recent poor form and defensive issues support a Manchester United win with both teams scoring,3.50,Man United & BTTS Yes,Win,+2.50
 05 May 2026,CL,Arsenal vs Atletico Madrid,Arsenal average close to 2 goals per game while Atletico matches are usually low scoring. Atletico’s defensive style keeps games tight which supports an Arsenal win under 3.5 goals,2.25,Arsenal & under 3.5,Win,+1.25
